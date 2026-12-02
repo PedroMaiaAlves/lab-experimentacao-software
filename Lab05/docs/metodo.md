@@ -96,6 +96,11 @@ por experimento e 160 no total, além de repetições exclusivamente técnicas. 
 apresentado como suficiente para razão 1,20 no Kafka; é a maior amostra permitida pelo
 protocolo e reduz a incerteza dentro do tempo disponível.
 
+**Desvio durante a execução:** o E1 foi concluído com n = 20 por célula. Por restrição de
+prazo, o grupo encerrou o E2 após o primeiro bloco balanceado, com n = 10 por célula, e não
+executou o `E2-B2`. Nenhuma observação foi estimada ou duplicada. H2 e H3 são reportadas com
+essa amostra menor e com a consequente perda de poder.
+
 Cada experimento é dividido em dois blocos balanceados de 40 execuções (10 por célula):
 `E1-B1`, `E1-B2`, `E2-B1` e `E2-B2`. Todo o E1 precede o E2. O E1 mede por 120 s; o E2,
 por 60 s. As colunas `bloco`, `ordem` e `ordem_no_bloco` ficam congeladas nos planos.
@@ -137,8 +142,8 @@ A tabela da seção 3 foi escrita antes de qualquer dado. Esta seção registra 
 (19/11), os mini-pilotos do portão G1 (25/11) e a verificação do E2 mostraram de fato. Cada
 linha traz a **evidência**, a **mitigação aplicada** e o **risco residual**.
 
-> **Situação:** esta é a revisão parcial. A coleta oficial (#210) e a análise (#211) ainda não
-> existem. As linhas marcadas com ⏳ dependem delas e serão completadas quando forem entregues.
+> **Situação final:** coleta oficial `20261203T034145.863062Z` validada com 120 IDs: E1 com
+> n = 20 e E2 com n = 10 por célula. A redução do E2 está registrada como desvio de protocolo.
 
 ### 4.1 Ameaças confirmadas pela evidência
 
@@ -150,18 +155,19 @@ linha traz a **evidência**, a **mitigação aplicada** e o **risco residual**.
 | **Conclusão** | A variância do Kafka no E1 é alta | Portão G1 reprovado para o Kafka: CV de 20,3% (1 KiB) e 30% (16 KiB), com CV de 20–43% entre intervalos de cada execução. A CPU do broker fica em 90–150% de 400%, então o limite não é CPU | Medição de 120 s (estabilizou o RabbitMQ: CV de 4% e 11%); n revisado na #207 com o CV observado (n = 15 dá poder ≥ 84% para razão 1,5) | Médio: diferenças menores que cerca de 1,5× entre os brokers no E1 não serão detectáveis. As razões observadas (cerca de 14× e 2,2×) estão muito acima disso |
 | **Interna** | Interrupção da máquina durante a coleta | No mini-piloto de 25/11 a máquina suspendeu: 3 execuções ficaram horas paradas e falharam com timeout negativo (salto de relógio) | O coletor bloqueia a suspensão (`sem_suspensao`); as falhas foram preservadas e repetidas com `--repetir-falhas` | Baixo. Fechar a tampa do notebook ainda suspende: está no protocolo |
 | **Interna** | Falha de partida do broker confundida com desempenho | `E1-rabbitmq-1k-r02` falhou duas vezes, em coletas diferentes: o healthcheck `ping` aprovava o container antes de a porta AMQP abrir | Healthcheck `check_port_connectivity` | Baixo; as falhas são registradas e não entram na análise |
-| **Interna** | Mudança de máquina entre as fases | O piloto de 19/11 rodou na máquina do Pedro (Ryzen 5 5600, 16 GiB); os mini-pilotos do G1, na do Diogo (16 processadores lógicos, 7,6 GiB para a VM Docker). O throughput absoluto difere entre máquinas | Coleta oficial inteira numa só máquina, registrada no manifesto; o G1 deve ser reconferido nessa máquina antes da coleta (#207) | ⏳ Confirmar que a #210 foi coletada numa única máquina |
+| **Interna** | Mudança de máquina entre as fases | O piloto e os mini-pilotos usaram máquinas diferentes. A coleta oficial inteira registrou a mesma máquina AMD64, 12 processadores lógicos e 16 GiB | Manifesto recusa mudança das características da máquina durante a coleta | Baixo dentro da coleta oficial; comparações com o piloto continuam inválidas |
 | **Conclusão** | Reprodutibilidade quebrada por fim de linha | Com `core.autocrlf=true`, o patch do OMB virava CRLF e o build falhava ("corrupt patch") | `.gitattributes` força LF em `Lab05/benchmark/**` | Baixo |
 
-### 4.2 Ameaças previstas que ainda dependem da coleta oficial ⏳
+### 4.2 Checagens sobre a coleta oficial
 
-| Tipo | Ameaça | O que verificar quando a #210/#211 forem entregues |
+| Tipo | Evidência observada | Consequência para a conclusão |
 | --- | --- | --- |
-| Interna | Efeito de ordem e deriva da máquina | Regressão do log do throughput na posição de execução (`ordem`) e por bloco; inclinação com IC contendo 0 |
-| Interna | Efeito de bloco (sessões em dias diferentes) | Mediana por bloco em cada célula; incluir o bloco como covariável se houver diferença |
-| Conclusão | Normalidade do log para escolher entre Welch e Mann-Whitney | Shapiro por célula; a escolha segue a regra pré-registrada no `plano_analise.md`, sem trocar de teste depois de ver p-valores |
-| Conclusão | Execuções repetidas alteram o resultado | Análise de sensibilidade com e sem as execuções que precisaram de repetição |
-| Construto | Latência do E2 sob a mesma carga relativa | Reportar a carga relativa (taxa ÷ capacidade) de cada broker junto da latência |
+| Interna — ordem | Houve tendência pequena no RabbitMQ no E1 e no Kafka 1 KiB no E2; as razões entre brokers permaneceram grandes | A direção das conclusões não muda, mas deriva temporal continua como risco residual |
+| Interna — bloco | Efeito de bloco significativo no E1 1 KiB (p = 8,92e-05); o efeito ajustado do broker permaneceu 13,385× | O bloco explica parte da variação, sem explicar a diferença entre brokers |
+| Conclusão — normalidade | Shapiro no log não rejeitou normalidade nas quatro comparações; o teste recomendado foi Welch-log | A escolha seguiu a regra pré-registrada; Mann-Whitney é reportado como checagem |
+| Conclusão — repetição | Um ID (`E1-kafka-1k-r01`) foi repetido após timeout de `docker stats`; removê-lo não altera direção nem significância | Risco residual baixo para repetição técnica |
+| Construto — carga relativa | A mesma taxa absoluta representou 3,7%/17,1% da capacidade do Kafka e cerca de 50% da capacidade do RabbitMQ | A latência compara a mesma demanda, não a mesma utilização relativa; isso favorece um Kafka mais ocioso |
+| Conclusão — redução do E2 | `E2-B2` não foi executado; H2 e H3 usam n = 10 por célula e não permitem checar efeito de bloco no E2 | ICs e magnitudes têm prioridade; a ausência de interação significativa no E2 não comprova ausência de interação |
 
 ### 4.3 Verificação da correção do timestamp do RabbitMQ
 
@@ -203,7 +209,11 @@ uma verificação de instrumento (n = 1–2, sem inferência), não um resultado
   estável não é uma métrica válida, e por isso a revisão verificou o que gera cada número no
   código da ferramenta.
 
-### 4.5 Revisão da análise (a fazer na PR da #211)
+### 4.5 Revisão final da análise
 
-O checklist está em [`revisao_analise.md`](revisao_analise.md) e é preenchido na revisão da PR
-do Lorran.
+O checklist em [`revisao_analise.md`](revisao_analise.md) foi preenchido com a coleta oficial.
+A análise respeitou as hipóteses e a semente pré-registradas, preservou valores extremos
+tecnicamente válidos e reproduziu as conclusões com e sem a única repetição técnica. A única
+exceção ao plano foi a redução explícita do E2 para n = 10 por célula e um bloco. Por isso, a
+integridade do desenho executado foi aprovada, mas não se declara o portão G3 completo de 160
+IDs. Essa limitação acompanha H2, H3 e todas as recomendações.
