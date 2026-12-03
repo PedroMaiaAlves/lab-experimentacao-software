@@ -1,0 +1,2423 @@
+{
+  "arquivo": "data/oficial/20261203T034145.863062Z/resultados.csv",
+  "metadados_coleta": {
+    "colecao_id": "20261203T034145.863062Z",
+    "origem": "oficial",
+    "schema": 2,
+    "valido_g3": true,
+    "avisos_g3": [
+      "E2 validado com n=10 por célula; E2-B2 não foi executado por restrição de prazo"
+    ],
+    "fase_validacao": "reduzida",
+    "desenho_reduzido": true,
+    "omb_referencia_esperada": "lab05/openmessaging-benchmark:5b1fa709-ts-ms",
+    "omb_fingerprint_esperado": "sha256:b8475ccc9922bc4f60049271e2d1de9b3bccbb3622f13aaac593e12339999fd6",
+    "omb_imagem": "sha256:b8475ccc9922bc4f60049271e2d1de9b3bccbb3622f13aaac593e12339999fd6",
+    "omb_timestamp_ms_valido": true,
+    "maquina_unica": true,
+    "ambiente": {
+      "so": "Windows-11-10.0.26300-SP0",
+      "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+      "processadores_logicos": 12,
+      "memoria_total_bytes": 17102999552,
+      "git_commit": "c990257d4796d0bbb0d448d3664a986e628f026e"
+    },
+    "taxas_e2": {
+      "1024": 5253,
+      "16384": 1597
+    },
+    "blocos_registrados": [
+      "E1-B1",
+      "E1-B2",
+      "E2-B1"
+    ]
+  },
+  "contagens_status": {
+    "sucesso": 120,
+    "falha": 1
+  },
+  "alfa": 0.05,
+  "semente": 42,
+  "descritiva": [
+    {
+      "experimento": "E1",
+      "broker": "kafka",
+      "tamanho_bytes": 1024,
+      "metrica": "throughput_msg_s",
+      "n": 20,
+      "mediana": 143050.7372035,
+      "q1": 128173.81332675001,
+      "q3": 153317.211785,
+      "iqr": 25143.398458249983,
+      "media_geometrica": 140343.9909401783,
+      "desvio_padrao": 21644.765540900946,
+      "cv": 0.15249704768736988,
+      "variancia_log": 0.02410906241704347,
+      "desvio_log": 0.1552709322991379
+    },
+    {
+      "experimento": "E1",
+      "broker": "kafka",
+      "tamanho_bytes": 1024,
+      "metrica": "throughput_mib_s",
+      "n": 20,
+      "mediana": 139.69798550000002,
+      "q1": 125.16973949999999,
+      "q3": 149.72383925000003,
+      "iqr": 24.554099750000034,
+      "media_geometrica": 137.05467862166165,
+      "desvio_padrao": 21.137466192694458,
+      "cv": 0.15249704662127764,
+      "variancia_log": 0.024109062081459808,
+      "desvio_log": 0.1552709312184989
+    },
+    {
+      "experimento": "E1",
+      "broker": "kafka",
+      "tamanho_bytes": 1024,
+      "metrica": "throughput_consumo_msg_s",
+      "n": 20,
+      "mediana": 132504.768292,
+      "q1": 113060.0538445,
+      "q3": 141638.60501325,
+      "iqr": 28578.551168749997,
+      "media_geometrica": 127131.69437428443,
+      "desvio_padrao": 23905.83396191441,
+      "cv": 0.18484867307104483,
+      "variancia_log": 0.037341386339192824,
+      "desvio_log": 0.19323919462467448
+    },
+    {
+      "experimento": "E1",
+      "broker": "kafka",
+      "tamanho_bytes": 1024,
+      "metrica": "latencia_p50_ms",
+      "n": 20,
+      "mediana": 412.001,
+      "q1": 303.001,
+      "q3": 708.253,
+      "iqr": 405.25200000000007,
+      "media_geometrica": 576.7514526484223,
+      "desvio_padrao": 2121.248865756438,
+      "cv": 1.7066887840427776,
+      "variancia_log": 1.167021222401359,
+      "desvio_log": 1.0802875646795898
+    },
+    {
+      "experimento": "E1",
+      "broker": "kafka",
+      "tamanho_bytes": 1024,
+      "metrica": "latencia_p99_ms",
+      "n": 20,
+      "mediana": 5567.007,
+      "q1": 3693.507,
+      "q3": 26218.847,
+      "iqr": 22525.34,
+      "media_geometrica": 8090.09302268637,
+      "desvio_padrao": 13629.053406037152,
+      "cv": 0.9970709687180764,
+      "variancia_log": 1.1480223485254235,
+      "desvio_log": 1.0714580479540128
+    },
+    {
+      "experimento": "E1",
+      "broker": "kafka",
+      "tamanho_bytes": 1024,
+      "metrica": "cpu_percent_medio",
+      "n": 20,
+      "mediana": 157.546426,
+      "q1": 147.2866325,
+      "q3": 170.7838825,
+      "iqr": 23.497250000000008,
+      "media_geometrica": 159.92767709676548,
+      "desvio_padrao": 27.88967505526425,
+      "cv": 0.17218275284990373,
+      "variancia_log": 0.025634573349210127,
+      "desvio_log": 0.16010800526272922
+    },
+    {
+      "experimento": "E1",
+      "broker": "kafka",
+      "tamanho_bytes": 1024,
+      "metrica": "memoria_mib_media",
+      "n": 20,
+      "mediana": 3425.2424535,
+      "q1": 3380.0691512500002,
+      "q3": 3494.9787822499998,
+      "iqr": 114.90963099999954,
+      "media_geometrica": 3417.667217684725,
+      "desvio_padrao": 92.13443394950443,
+      "cv": 0.02694881582265326,
+      "variancia_log": 0.000746059682306119,
+      "desvio_log": 0.027314093107883318
+    },
+    {
+      "experimento": "E1",
+      "broker": "kafka",
+      "tamanho_bytes": 16384,
+      "metrica": "throughput_msg_s",
+      "n": 20,
+      "mediana": 9347.882195499998,
+      "q1": 8309.7931095,
+      "q3": 9833.57128575,
+      "iqr": 1523.77817625,
+      "media_geometrica": 8980.194135946655,
+      "desvio_padrao": 1288.8028800481686,
+      "cv": 0.14204864530777772,
+      "variancia_log": 0.022510323421423475,
+      "desvio_log": 0.1500344074585009
+    },
+    {
+      "experimento": "E1",
+      "broker": "kafka",
+      "tamanho_bytes": 16384,
+      "metrica": "throughput_mib_s",
+      "n": 20,
+      "mediana": 146.06065949999999,
+      "q1": 129.84051725,
+      "q3": 153.649551,
+      "iqr": 23.809033749999998,
+      "media_geometrica": 140.31553329301832,
+      "desvio_padrao": 20.13754494841148,
+      "cv": 0.1420486450285908,
+      "variancia_log": 0.022510323281604103,
+      "desvio_log": 0.15003440699254322
+    },
+    {
+      "experimento": "E1",
+      "broker": "kafka",
+      "tamanho_bytes": 16384,
+      "metrica": "throughput_consumo_msg_s",
+      "n": 20,
+      "mediana": 9331.722283,
+      "q1": 8248.6646585,
+      "q3": 9908.51602175,
+      "iqr": 1659.8513632499998,
+      "media_geometrica": 8608.855170323795,
+      "desvio_padrao": 1831.8699466782098,
+      "cv": 0.20588316670238027,
+      "variancia_log": 0.09182979181121506,
+      "desvio_log": 0.30303430797719105
+    },
+    {
+      "experimento": "E1",
+      "broker": "kafka",
+      "tamanho_bytes": 16384,
+      "metrica": "latencia_p50_ms",
+      "n": 20,
+      "mediana": 158.0,
+      "q1": 143.0,
+      "q3": 177.5,
+      "iqr": 34.5,
+      "media_geometrica": 165.0402715548947,
+      "desvio_padrao": 32.4035004606796,
+      "cv": 0.19316542748542237,
+      "variancia_log": 0.03290651330355802,
+      "desvio_log": 0.18140152508608637
+    },
+    {
+      "experimento": "E1",
+      "broker": "kafka",
+      "tamanho_bytes": 16384,
+      "metrica": "latencia_p99_ms",
+      "n": 20,
+      "mediana": 3465.015,
+      "q1": 2961.763,
+      "q3": 4403.5109999999995,
+      "iqr": 1441.7479999999996,
+      "media_geometrica": 3447.5290577970286,
+      "desvio_padrao": 1444.553584986237,
+      "cv": 0.3881319861464824,
+      "variancia_log": 0.17052639248339446,
+      "desvio_log": 0.4129484138284036
+    },
+    {
+      "experimento": "E1",
+      "broker": "kafka",
+      "tamanho_bytes": 16384,
+      "metrica": "cpu_percent_medio",
+      "n": 20,
+      "mediana": 138.16300999999999,
+      "q1": 134.48650600000002,
+      "q3": 153.56940500000002,
+      "iqr": 19.082898999999998,
+      "media_geometrica": 139.4316882376183,
+      "desvio_padrao": 23.475646950377214,
+      "cv": 0.1661065250873613,
+      "variancia_log": 0.02912510138664384,
+      "desvio_log": 0.17066077870044963
+    },
+    {
+      "experimento": "E1",
+      "broker": "kafka",
+      "tamanho_bytes": 16384,
+      "metrica": "memoria_mib_media",
+      "n": 20,
+      "mediana": 3467.9954285000003,
+      "q1": 3440.806309,
+      "q3": 3484.15388625,
+      "iqr": 43.347577250000086,
+      "media_geometrica": 3450.825717620394,
+      "desvio_padrao": 64.35891862725587,
+      "cv": 0.018647129322152067,
+      "variancia_log": 0.00036239996539332204,
+      "desvio_log": 0.01903680554592398
+    },
+    {
+      "experimento": "E1",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 1024,
+      "metrica": "throughput_msg_s",
+      "n": 20,
+      "mediana": 10506.57107,
+      "q1": 9686.2791875,
+      "q3": 11410.628660499999,
+      "iqr": 1724.3494729999984,
+      "media_geometrica": 10485.275583084844,
+      "desvio_padrao": 1159.140078549647,
+      "cv": 0.10992284300801976,
+      "variancia_log": 0.011915807607834505,
+      "desvio_log": 0.10915955115258813
+    },
+    {
+      "experimento": "E1",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 1024,
+      "metrica": "throughput_mib_s",
+      "n": 20,
+      "mediana": 10.2603235,
+      "q1": 9.459257000000001,
+      "q3": 11.14319175,
+      "iqr": 1.6839347499999988,
+      "media_geometrica": 10.239526868709826,
+      "desvio_padrao": 1.1319726541337742,
+      "cv": 0.10992283615360025,
+      "variancia_log": 0.011915806312876202,
+      "desvio_log": 0.10915954522109463
+    },
+    {
+      "experimento": "E1",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 1024,
+      "metrica": "throughput_consumo_msg_s",
+      "n": 20,
+      "mediana": 10507.073617,
+      "q1": 9685.489516500002,
+      "q3": 11410.29260525,
+      "iqr": 1724.803088749999,
+      "media_geometrica": 10485.168675177654,
+      "desvio_padrao": 1158.8619910634845,
+      "cv": 0.10989786262819444,
+      "variancia_log": 0.011910759313660204,
+      "desvio_log": 0.10913642523768223
+    },
+    {
+      "experimento": "E1",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 1024,
+      "metrica": "latencia_p50_ms",
+      "n": 20,
+      "mediana": 263.0005,
+      "q1": 231.5,
+      "q3": 316.751,
+      "iqr": 85.25099999999998,
+      "media_geometrica": 279.0303237387599,
+      "desvio_padrao": 78.64018659458775,
+      "cv": 0.27334045854834366,
+      "variancia_log": 0.06029084351617078,
+      "desvio_log": 0.2455419384059896
+    },
+    {
+      "experimento": "E1",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 1024,
+      "metrica": "latencia_p99_ms",
+      "n": 20,
+      "mediana": 564.003,
+      "q1": 516.251,
+      "q3": 684.253,
+      "iqr": 168.00200000000007,
+      "media_geometrica": 592.4012027883947,
+      "desvio_padrao": 173.9300596332966,
+      "cv": 0.283873545882287,
+      "variancia_log": 0.06729999350727546,
+      "desvio_log": 0.2594224229076497
+    },
+    {
+      "experimento": "E1",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 1024,
+      "metrica": "cpu_percent_medio",
+      "n": 20,
+      "mediana": 253.385217,
+      "q1": 232.102235,
+      "q3": 264.575761,
+      "iqr": 32.47352599999999,
+      "media_geometrica": 247.02588538686925,
+      "desvio_padrao": 23.5995168567018,
+      "cv": 0.09510388405980601,
+      "variancia_log": 0.00976429131500857,
+      "desvio_log": 0.09881442867824804
+    },
+    {
+      "experimento": "E1",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 1024,
+      "metrica": "memoria_mib_media",
+      "n": 20,
+      "mediana": 189.955435,
+      "q1": 185.40815225,
+      "q3": 190.48586949999998,
+      "iqr": 5.077717249999978,
+      "media_geometrica": 190.83718033984778,
+      "desvio_padrao": 7.637375538863564,
+      "cv": 0.039990961318758136,
+      "variancia_log": 0.0015229569811696098,
+      "desvio_log": 0.0390250814370657
+    },
+    {
+      "experimento": "E1",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 16384,
+      "metrica": "throughput_msg_s",
+      "n": 20,
+      "mediana": 3194.72001,
+      "q1": 3075.602864,
+      "q3": 3388.9473065,
+      "iqr": 313.34444250000024,
+      "media_geometrica": 3186.6359632486615,
+      "desvio_padrao": 353.80670637927057,
+      "cv": 0.11038587318433873,
+      "variancia_log": 0.012271826287583363,
+      "desvio_log": 0.11077827534125706
+    },
+    {
+      "experimento": "E1",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 16384,
+      "metrica": "throughput_mib_s",
+      "n": 20,
+      "mediana": 49.917500000000004,
+      "q1": 48.05629475,
+      "q3": 52.952301750000004,
+      "iqr": 4.896007000000004,
+      "media_geometrica": 49.79118682817869,
+      "desvio_padrao": 5.5282297873731165,
+      "cv": 0.11038587340179956,
+      "variancia_log": 0.012271826344719731,
+      "desvio_log": 0.11077827559914323
+    },
+    {
+      "experimento": "E1",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 16384,
+      "metrica": "throughput_consumo_msg_s",
+      "n": 20,
+      "mediana": 3197.9246540000004,
+      "q1": 3075.565795,
+      "q3": 3389.1284917499997,
+      "iqr": 313.56269674999976,
+      "media_geometrica": 3186.6052305867756,
+      "desvio_padrao": 354.04133989241484,
+      "cv": 0.11045934603160397,
+      "variancia_log": 0.012286675778002958,
+      "desvio_log": 0.1108452785553041
+    },
+    {
+      "experimento": "E1",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 16384,
+      "metrica": "latencia_p50_ms",
+      "n": 20,
+      "mediana": 179.0,
+      "q1": 147.5,
+      "q3": 208.25,
+      "iqr": 60.75,
+      "media_geometrica": 180.15243432506375,
+      "desvio_padrao": 76.65735193311446,
+      "cv": 0.3966742169830888,
+      "variancia_log": 0.14823826029765347,
+      "desvio_log": 0.385017220780647
+    },
+    {
+      "experimento": "E1",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 16384,
+      "metrica": "latencia_p99_ms",
+      "n": 20,
+      "mediana": 694.503,
+      "q1": 642.503,
+      "q3": 792.003,
+      "iqr": 149.5,
+      "media_geometrica": 721.5566868170592,
+      "desvio_padrao": 151.67814941950706,
+      "cv": 0.20633585790336245,
+      "variancia_log": 0.037758594958228746,
+      "desvio_log": 0.1943157094993319
+    },
+    {
+      "experimento": "E1",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 16384,
+      "metrica": "cpu_percent_medio",
+      "n": 20,
+      "mediana": 186.36874849999998,
+      "q1": 177.61407624999998,
+      "q3": 205.84978225,
+      "iqr": 28.23570600000002,
+      "media_geometrica": 191.6517856553977,
+      "desvio_padrao": 17.71988674044293,
+      "cv": 0.09209961728257303,
+      "variancia_log": 0.008053855055000322,
+      "desvio_log": 0.08974327303480925
+    },
+    {
+      "experimento": "E1",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 16384,
+      "metrica": "memoria_mib_media",
+      "n": 20,
+      "mediana": 219.804024,
+      "q1": 215.00789774999998,
+      "q3": 229.5537235,
+      "iqr": 14.545825750000006,
+      "media_geometrica": 224.78992943369366,
+      "desvio_padrao": 13.887272709389228,
+      "cv": 0.06167267834376616,
+      "variancia_log": 0.0035364637086908817,
+      "desvio_log": 0.0594681739142113
+    },
+    {
+      "experimento": "E2",
+      "broker": "kafka",
+      "tamanho_bytes": 1024,
+      "metrica": "throughput_msg_s",
+      "n": 10,
+      "mediana": 5294.127525,
+      "q1": 5287.7499072499995,
+      "q3": 5304.20666075,
+      "iqr": 16.45675350000056,
+      "media_geometrica": 5298.776863400439,
+      "desvio_padrao": 14.59341341318366,
+      "cv": 0.0027541004381247064,
+      "variancia_log": 7.566992728323345e-06,
+      "desvio_log": 0.0027508167384112203
+    },
+    {
+      "experimento": "E2",
+      "broker": "kafka",
+      "tamanho_bytes": 1024,
+      "metrica": "throughput_mib_s",
+      "n": 10,
+      "mediana": 5.1700465,
+      "q1": 5.16381825,
+      "q3": 5.1798895,
+      "iqr": 0.016071249999999537,
+      "media_geometrica": 5.174586765856953,
+      "desvio_padrao": 0.014251325951566,
+      "cv": 0.002754089945806485,
+      "variancia_log": 7.56693542016322e-06,
+      "desvio_log": 0.0027508063218196987
+    },
+    {
+      "experimento": "E2",
+      "broker": "kafka",
+      "tamanho_bytes": 1024,
+      "metrica": "throughput_consumo_msg_s",
+      "n": 10,
+      "mediana": 5294.218977,
+      "q1": 5287.7506365,
+      "q3": 5304.3786625,
+      "iqr": 16.628026000000318,
+      "media_geometrica": 5298.828060146892,
+      "desvio_padrao": 14.524651727295987,
+      "cv": 0.002741097187767056,
+      "variancia_log": 7.496079997029997e-06,
+      "desvio_log": 0.00273789700263359
+    },
+    {
+      "experimento": "E2",
+      "broker": "kafka",
+      "tamanho_bytes": 1024,
+      "metrica": "latencia_p50_ms",
+      "n": 10,
+      "mediana": 2.0,
+      "q1": 2.0,
+      "q3": 2.75,
+      "iqr": 0.75,
+      "media_geometrica": 2.258693870913711,
+      "desvio_padrao": 0.48304589153964794,
+      "cv": 0.2100199528433252,
+      "variancia_log": 0.03836045590840528,
+      "desvio_log": 0.19585825463432804
+    },
+    {
+      "experimento": "E2",
+      "broker": "kafka",
+      "tamanho_bytes": 1024,
+      "metrica": "latencia_p99_ms",
+      "n": 10,
+      "mediana": 29.0,
+      "q1": 8.5,
+      "q3": 34.75,
+      "iqr": 26.25,
+      "media_geometrica": 20.23914514553041,
+      "desvio_padrao": 18.73944147157718,
+      "cv": 0.7071487347764973,
+      "variancia_log": 0.6682776969209182,
+      "desvio_log": 0.8174825361565335
+    },
+    {
+      "experimento": "E2",
+      "broker": "kafka",
+      "tamanho_bytes": 1024,
+      "metrica": "cpu_percent_medio",
+      "n": 10,
+      "mediana": 216.931042,
+      "q1": 201.05960000000002,
+      "q3": 245.7099,
+      "iqr": 44.65029999999999,
+      "media_geometrica": 224.65827294871602,
+      "desvio_padrao": 30.000725067183666,
+      "cv": 0.13253301513401247,
+      "variancia_log": 0.01644346683154428,
+      "desvio_log": 0.12823208191222774
+    },
+    {
+      "experimento": "E2",
+      "broker": "kafka",
+      "tamanho_bytes": 1024,
+      "metrica": "memoria_mib_media",
+      "n": 10,
+      "mediana": 983.57936,
+      "q1": 976.41129975,
+      "q3": 988.66292025,
+      "iqr": 12.251620499999945,
+      "media_geometrica": 980.6970348990511,
+      "desvio_padrao": 13.312172679288025,
+      "cv": 0.013573058739253654,
+      "variancia_log": 0.0001869065901957321,
+      "desvio_log": 0.013671378503857324
+    },
+    {
+      "experimento": "E2",
+      "broker": "kafka",
+      "tamanho_bytes": 16384,
+      "metrica": "throughput_msg_s",
+      "n": 10,
+      "mediana": 1611.2445505,
+      "q1": 1607.06290575,
+      "q3": 1617.31453,
+      "iqr": 10.251624250000077,
+      "media_geometrica": 1612.5739626023674,
+      "desvio_padrao": 7.406326578393858,
+      "cv": 0.00459281657056491,
+      "variancia_log": 2.1030601001086036e-05,
+      "desvio_log": 0.004585913322456721
+    },
+    {
+      "experimento": "E2",
+      "broker": "kafka",
+      "tamanho_bytes": 16384,
+      "metrica": "throughput_mib_s",
+      "n": 10,
+      "mediana": 25.175696000000002,
+      "q1": 25.110357999999998,
+      "q3": 25.27053925,
+      "iqr": 0.16018125000000083,
+      "media_geometrica": 25.196468106401767,
+      "desvio_padrao": 0.11572382489146836,
+      "cv": 0.004592815474261437,
+      "variancia_log": 2.103059092791429e-05,
+      "desvio_log": 0.004585912224183351
+    },
+    {
+      "experimento": "E2",
+      "broker": "kafka",
+      "tamanho_bytes": 16384,
+      "metrica": "throughput_consumo_msg_s",
+      "n": 10,
+      "mediana": 1611.277416,
+      "q1": 1607.06277875,
+      "q3": 1617.26498575,
+      "iqr": 10.202207000000044,
+      "media_geometrica": 1612.6244890611524,
+      "desvio_padrao": 7.522986484001827,
+      "cv": 0.004665012231338852,
+      "variancia_log": 2.169387757960175e-05,
+      "desvio_log": 0.004657668685039947
+    },
+    {
+      "experimento": "E2",
+      "broker": "kafka",
+      "tamanho_bytes": 16384,
+      "metrica": "latencia_p50_ms",
+      "n": 10,
+      "mediana": 2.0,
+      "q1": 2.0,
+      "q3": 2.75,
+      "iqr": 0.75,
+      "media_geometrica": 2.3246161304788484,
+      "desvio_padrao": 0.6992058987801011,
+      "cv": 0.2913357911583755,
+      "variancia_log": 0.06478133779502256,
+      "desvio_log": 0.254521782555094
+    },
+    {
+      "experimento": "E2",
+      "broker": "kafka",
+      "tamanho_bytes": 16384,
+      "metrica": "latencia_p99_ms",
+      "n": 10,
+      "mediana": 30.0,
+      "q1": 19.75,
+      "q3": 115.25,
+      "iqr": 95.5,
+      "media_geometrica": 44.652383363330095,
+      "desvio_padrao": 108.65714897015393,
+      "cv": 1.2086432492305785,
+      "variancia_log": 1.6506381603541844,
+      "desvio_log": 1.2847716374337443
+    },
+    {
+      "experimento": "E2",
+      "broker": "kafka",
+      "tamanho_bytes": 16384,
+      "metrica": "cpu_percent_medio",
+      "n": 10,
+      "mediana": 222.743175,
+      "q1": 208.7085375,
+      "q3": 255.167727,
+      "iqr": 46.45918950000001,
+      "media_geometrica": 227.17867444991177,
+      "desvio_padrao": 29.406340609283394,
+      "cv": 0.1284863783959266,
+      "variancia_log": 0.016433340828141064,
+      "desvio_log": 0.1281925927194745
+    },
+    {
+      "experimento": "E2",
+      "broker": "kafka",
+      "tamanho_bytes": 16384,
+      "metrica": "memoria_mib_media",
+      "n": 10,
+      "mediana": 1326.4298665000001,
+      "q1": 1269.69301325,
+      "q3": 1521.81169225,
+      "iqr": 252.11867900000016,
+      "media_geometrica": 1382.9811217789252,
+      "desvio_padrao": 175.2060831197406,
+      "cv": 0.1258294655620177,
+      "variancia_log": 0.014745338842355429,
+      "desvio_log": 0.12143038681629664
+    },
+    {
+      "experimento": "E2",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 1024,
+      "metrica": "throughput_msg_s",
+      "n": 10,
+      "mediana": 5304.460053,
+      "q1": 5286.60966775,
+      "q3": 5321.59779625,
+      "iqr": 34.98812850000013,
+      "media_geometrica": 5313.684936879365,
+      "desvio_padrao": 42.13353510386967,
+      "cv": 0.007929027467948924,
+      "variancia_log": 6.202434159891853e-05,
+      "desvio_log": 0.007875553415406343
+    },
+    {
+      "experimento": "E2",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 1024,
+      "metrica": "throughput_mib_s",
+      "n": 10,
+      "mediana": 5.180137,
+      "q1": 5.16270475,
+      "q3": 5.19687275,
+      "iqr": 0.0341680000000002,
+      "media_geometrica": 5.189145509271543,
+      "desvio_padrao": 0.041146084209530656,
+      "cv": 0.007929037745142961,
+      "variancia_log": 6.202450068847861e-05,
+      "desvio_log": 0.007875563515614524
+    },
+    {
+      "experimento": "E2",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 1024,
+      "metrica": "throughput_consumo_msg_s",
+      "n": 10,
+      "mediana": 5304.492314,
+      "q1": 5286.65945125,
+      "q3": 5321.8383925,
+      "iqr": 35.17894125000021,
+      "media_geometrica": 5313.595169623806,
+      "desvio_padrao": 42.10016627124117,
+      "cv": 0.007922882025077996,
+      "variancia_log": 6.193568349847583e-05,
+      "desvio_log": 0.007869922712357208
+    },
+    {
+      "experimento": "E2",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 1024,
+      "metrica": "latencia_p50_ms",
+      "n": 10,
+      "mediana": 12.0,
+      "q1": 10.0,
+      "q3": 15.25,
+      "iqr": 5.25,
+      "media_geometrica": 12.67174288282376,
+      "desvio_padrao": 4.595891885393108,
+      "cv": 0.34555578085662464,
+      "variancia_log": 0.10220533046070346,
+      "desvio_log": 0.3196956841446307
+    },
+    {
+      "experimento": "E2",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 1024,
+      "metrica": "latencia_p99_ms",
+      "n": 10,
+      "mediana": 112.0,
+      "q1": 68.25,
+      "q3": 681.7525,
+      "iqr": 613.5025,
+      "media_geometrica": 189.06964978051533,
+      "desvio_padrao": 428.8620196194162,
+      "cv": 1.1485281512587155,
+      "variancia_log": 1.5599681489488797,
+      "desvio_log": 1.248986848989564
+    },
+    {
+      "experimento": "E2",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 1024,
+      "metrica": "cpu_percent_medio",
+      "n": 10,
+      "mediana": 255.96729200000001,
+      "q1": 251.94770825,
+      "q3": 270.11427100000003,
+      "iqr": 18.166562750000026,
+      "media_geometrica": 258.10834123696225,
+      "desvio_padrao": 14.450507486070522,
+      "cv": 0.055906362721918804,
+      "variancia_log": 0.0031959801510269576,
+      "desvio_log": 0.05653300054859071
+    },
+    {
+      "experimento": "E2",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 1024,
+      "metrica": "memoria_mib_media",
+      "n": 10,
+      "mediana": 181.054167,
+      "q1": 177.32137525,
+      "q3": 186.834215,
+      "iqr": 9.512839750000012,
+      "media_geometrica": 181.89078598120642,
+      "desvio_padrao": 5.9775458386883535,
+      "cv": 0.03284755865071866,
+      "variancia_log": 0.0010656085072004258,
+      "desvio_log": 0.0326436595252497
+    },
+    {
+      "experimento": "E2",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 16384,
+      "metrica": "throughput_msg_s",
+      "n": 10,
+      "mediana": 1618.7600244999999,
+      "q1": 1611.7435277499999,
+      "q3": 1625.70197725,
+      "iqr": 13.958449500000143,
+      "media_geometrica": 1618.2917542855832,
+      "desvio_padrao": 10.099275467396135,
+      "cv": 0.006240591982118735,
+      "variancia_log": 3.892201702230717e-05,
+      "desvio_log": 0.006238751239014678
+    },
+    {
+      "experimento": "E2",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 16384,
+      "metrica": "throughput_mib_s",
+      "n": 10,
+      "mediana": 25.2931255,
+      "q1": 25.18349275,
+      "q3": 25.40159375,
+      "iqr": 0.21810100000000077,
+      "media_geometrica": 25.285808730934125,
+      "desvio_padrao": 0.1578011950349416,
+      "cv": 0.0062405925918605646,
+      "variancia_log": 3.892202499976957e-05,
+      "desvio_log": 0.006238751878362336
+    },
+    {
+      "experimento": "E2",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 16384,
+      "metrica": "throughput_consumo_msg_s",
+      "n": 10,
+      "mediana": 1619.5310115,
+      "q1": 1611.8059584999999,
+      "q3": 1625.7637545,
+      "iqr": 13.957796000000144,
+      "media_geometrica": 1618.477975891321,
+      "desvio_padrao": 10.12098929485944,
+      "cv": 0.006253289437682594,
+      "variancia_log": 3.909361322634784e-05,
+      "desvio_log": 0.006252488562672293
+    },
+    {
+      "experimento": "E2",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 16384,
+      "metrica": "latencia_p50_ms",
+      "n": 10,
+      "mediana": 10.0,
+      "q1": 10.0,
+      "q3": 10.75,
+      "iqr": 0.75,
+      "media_geometrica": 10.213744226032292,
+      "desvio_padrao": 1.4181364924121764,
+      "cv": 0.13768315460312391,
+      "variancia_log": 0.018620131849977906,
+      "desvio_log": 0.13645560395226686
+    },
+    {
+      "experimento": "E2",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 16384,
+      "metrica": "latencia_p99_ms",
+      "n": 10,
+      "mediana": 104.5,
+      "q1": 88.0,
+      "q3": 199.5,
+      "iqr": 111.5,
+      "media_geometrica": 126.18124695949324,
+      "desvio_padrao": 113.80418172403762,
+      "cv": 0.7295135177736272,
+      "variancia_log": 0.46671492898181505,
+      "desvio_log": 0.6831653745483702
+    },
+    {
+      "experimento": "E2",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 16384,
+      "metrica": "cpu_percent_medio",
+      "n": 10,
+      "mediana": 197.3770835,
+      "q1": 189.85937525,
+      "q3": 208.72800825000002,
+      "iqr": 18.868633000000017,
+      "media_geometrica": 197.95983553153522,
+      "desvio_padrao": 15.350848533770947,
+      "cv": 0.07733699369850056,
+      "variancia_log": 0.005977452233114854,
+      "desvio_log": 0.07731398471890356
+    },
+    {
+      "experimento": "E2",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 16384,
+      "metrica": "memoria_mib_media",
+      "n": 10,
+      "mediana": 190.975,
+      "q1": 186.75000025,
+      "q3": 192.5583335,
+      "iqr": 5.808333250000004,
+      "media_geometrica": 190.54231320057863,
+      "desvio_padrao": 5.671432996078897,
+      "cv": 0.029753028303241034,
+      "variancia_log": 0.0008639289848484071,
+      "desvio_log": 0.029392668896315064
+    }
+  ],
+  "comparacoes": {
+    "E1_throughput_msg_s_1k": {
+      "disponivel": true,
+      "n_kafka": 20,
+      "n_rabbitmq": 20,
+      "shapiro_log_kafka_p": 0.9659381399601131,
+      "shapiro_log_rabbitmq_p": 0.7414568663200811,
+      "teste_recomendado": "welch_log",
+      "welch_t": 61.122992494629386,
+      "welch_p": 1.9751300670389406e-36,
+      "mann_whitney_u": 400.0,
+      "mann_whitney_p": 1.4508889103849668e-11,
+      "razao_geometrica": 13.384864310727835,
+      "ic95_bootstrap": [
+        12.300971111223777,
+        14.512851211583634
+      ],
+      "cliff_delta": 1.0,
+      "cliff_magnitude": "grande",
+      "welch_p_holm": 7.900520268155762e-36,
+      "mann_whitney_p_holm": 5.803555641539867e-11,
+      "p_recomendado_holm": 7.900520268155762e-36
+    },
+    "E1_throughput_msg_s_16k": {
+      "disponivel": true,
+      "n_kafka": 20,
+      "n_rabbitmq": 20,
+      "shapiro_log_kafka_p": 0.24605261844364756,
+      "shapiro_log_rabbitmq_p": 0.5862695254916661,
+      "teste_recomendado": "welch_log",
+      "welch_t": 24.843906786413307,
+      "welch_p": 8.327541770912947e-24,
+      "mann_whitney_u": 400.0,
+      "mann_whitney_p": 1.4508889103849668e-11,
+      "razao_geometrica": 2.8180797052173063,
+      "ic95_bootstrap": [
+        2.5944787615256812,
+        3.0424344009011572
+      ],
+      "cliff_delta": 1.0,
+      "cliff_magnitude": "grande",
+      "welch_p_holm": 2.498262531273884e-23,
+      "mann_whitney_p_holm": 5.803555641539867e-11,
+      "p_recomendado_holm": 2.498262531273884e-23
+    },
+    "E2_latencia_p99_ms_1k": {
+      "disponivel": true,
+      "n_kafka": 10,
+      "n_rabbitmq": 10,
+      "shapiro_log_kafka_p": 0.09104497359488538,
+      "shapiro_log_rabbitmq_p": 0.08416731605014025,
+      "teste_recomendado": "welch_log",
+      "welch_t": -4.7336723631883135,
+      "welch_p": 0.00024370995223712365,
+      "mann_whitney_u": 3.0,
+      "mann_whitney_p": 0.0004374549211627663,
+      "razao_geometrica": 0.10704597575034049,
+      "ic95_bootstrap": [
+        0.04273047168154233,
+        0.2483375764472759
+      ],
+      "cliff_delta": -0.94,
+      "cliff_magnitude": "grande",
+      "welch_p_holm": 0.0004874199044742473,
+      "mann_whitney_p_holm": 0.0008749098423255326,
+      "p_recomendado_holm": 0.0004874199044742473
+    },
+    "E2_latencia_p99_ms_16k": {
+      "disponivel": true,
+      "n_kafka": 10,
+      "n_rabbitmq": 10,
+      "shapiro_log_kafka_p": 0.37483756996482553,
+      "shapiro_log_rabbitmq_p": 0.6956709854888029,
+      "teste_recomendado": "welch_log",
+      "welch_t": -2.2575645184965527,
+      "welch_p": 0.040838172341488004,
+      "mann_whitney_u": 28.0,
+      "mann_whitney_p": 0.10332875818721182,
+      "razao_geometrica": 0.35387495716906664,
+      "ic95_bootstrap": [
+        0.15379421532137613,
+        0.8582411463720218
+      ],
+      "cliff_delta": -0.44,
+      "cliff_magnitude": "médio",
+      "welch_p_holm": 0.040838172341488004,
+      "mann_whitney_p_holm": 0.10332875818721182,
+      "p_recomendado_holm": 0.040838172341488004
+    }
+  },
+  "interacoes": {
+    "E1_throughput_msg_s": {
+      "disponivel": true,
+      "n_total": 80,
+      "contraste_log": -1.5580688421102415,
+      "razao_das_razoes": 0.2105422692226057,
+      "anova_f": 685.6886579546366,
+      "anova_gl": [
+        1,
+        76
+      ],
+      "anova_p": 8.824434552351972e-40,
+      "permutacao_p": 0.0001999600079984003,
+      "permutacoes": 5000
+    },
+    "E2_latencia_p99_ms": {
+      "disponivel": true,
+      "n_total": 40,
+      "contraste_log": 1.1956852003123286,
+      "razao_das_razoes": 3.3058221450042793,
+      "anova_f": 3.2899103657807407,
+      "anova_gl": [
+        1,
+        36
+      ],
+      "anova_p": 0.07804939695748381,
+      "permutacao_p": 0.07938412317536493,
+      "permutacoes": 5000
+    }
+  },
+  "checagens": {
+    "efeito_ordem": [
+      {
+        "experimento": "E1",
+        "metrica": "throughput_msg_s",
+        "broker": "kafka",
+        "tamanho_bytes": 1024,
+        "disponivel": true,
+        "n": 20,
+        "inclinacao_log": -0.001839227837146611,
+        "intercepto_log": 11.92882345103921,
+        "erro_padrao": 0.0015219098571019316,
+        "ic95_inclinacao": [
+          -0.005036641799192148,
+          0.001358186124898926
+        ],
+        "ic95_contem_zero": true,
+        "p_valor": 0.24249225892736934,
+        "r2": 0.07504812321549803,
+        "variacao_pct_por_posicao": -0.18375374940956535,
+        "por_bloco": {
+          "E1-B1": {
+            "disponivel": true,
+            "n": 10,
+            "inclinacao_log": 0.0068211773010109,
+            "intercepto_log": 11.792331892288104,
+            "erro_padrao": 0.001430766565213547,
+            "ic95_inclinacao": [
+              0.0035218236851165996,
+              0.0101205309169052
+            ],
+            "ic95_contem_zero": false,
+            "p_valor": 0.0014131380278985827,
+            "r2": 0.7396599517081687,
+            "variacao_pct_por_posicao": 0.6844494517703081
+          },
+          "E1-B2": {
+            "disponivel": true,
+            "n": 10,
+            "inclinacao_log": 0.00466432276330289,
+            "intercepto_log": 11.657933080697525,
+            "erro_padrao": 0.003522064229312035,
+            "ic95_inclinacao": [
+              -0.0034575719139453356,
+              0.012786217440551115
+            ],
+            "ic95_contem_zero": true,
+            "p_valor": 0.22198119732155155,
+            "r2": 0.17980772113419397,
+            "variacao_pct_por_posicao": 0.4675217649225072
+          }
+        }
+      },
+      {
+        "experimento": "E1",
+        "metrica": "throughput_msg_s",
+        "broker": "rabbitmq",
+        "tamanho_bytes": 1024,
+        "disponivel": true,
+        "n": 20,
+        "inclinacao_log": -0.001969449219885308,
+        "intercepto_log": 9.334043383817187,
+        "erro_padrao": 0.0009156874549217958,
+        "ic95_inclinacao": [
+          -0.003893237175902731,
+          -4.566126386788523e-05
+        ],
+        "ic95_contem_zero": false,
+        "p_valor": 0.04532632076861792,
+        "r2": 0.204451088495475,
+        "variacao_pct_por_posicao": -0.19675111273042,
+        "por_bloco": {
+          "E1-B1": {
+            "disponivel": true,
+            "n": 10,
+            "inclinacao_log": -0.00477425319722168,
+            "intercepto_log": 9.390493584802083,
+            "erro_padrao": 0.006242446374583006,
+            "ic95_inclinacao": [
+              -0.019169360350800344,
+              0.009620853956356985
+            ],
+            "ic95_contem_zero": true,
+            "p_valor": 0.46634696204606224,
+            "r2": 0.06813412396161285,
+            "variacao_pct_por_posicao": -0.4762874565784059
+          },
+          "E1-B2": {
+            "disponivel": true,
+            "n": 10,
+            "inclinacao_log": 0.0024360839782622402,
+            "intercepto_log": 9.149694147631633,
+            "erro_padrao": 0.0021679633432735053,
+            "ic95_inclinacao": [
+              -0.0025632484562975112,
+              0.007435416412821992
+            ],
+            "ic95_contem_zero": true,
+            "p_valor": 0.2937366687705775,
+            "r2": 0.1363156462137575,
+            "variacao_pct_por_posicao": 0.24390536417970843
+          }
+        }
+      },
+      {
+        "experimento": "E1",
+        "metrica": "throughput_msg_s",
+        "broker": "kafka",
+        "tamanho_bytes": 16384,
+        "disponivel": true,
+        "n": 20,
+        "inclinacao_log": 0.0006836749444977981,
+        "intercepto_log": 9.074677739546004,
+        "erro_padrao": 0.0016983968720768708,
+        "ic95_inclinacao": [
+          -0.002884524477124939,
+          0.004251874366120535
+        ],
+        "ic95_contem_zero": true,
+        "p_valor": 0.6920260546071175,
+        "r2": 0.008921879410440125,
+        "variacao_pct_por_posicao": 0.06839087034813396,
+        "por_bloco": {
+          "E1-B1": {
+            "disponivel": true,
+            "n": 10,
+            "inclinacao_log": 0.0008481794735116114,
+            "intercepto_log": 9.09254059732383,
+            "erro_padrao": 0.004753357743954259,
+            "ic95_inclinacao": [
+              -0.010113083140151654,
+              0.011809442087174877
+            ],
+            "ic95_contem_zero": true,
+            "p_valor": 0.8628149355160672,
+            "r2": 0.003964235621855777,
+            "variacao_pct_por_posicao": 0.08485392794408408
+          },
+          "E1-B2": {
+            "disponivel": true,
+            "n": 10,
+            "inclinacao_log": 0.006773415357293624,
+            "intercepto_log": 8.970565542515635,
+            "erro_padrao": 0.0038599027412010265,
+            "ic95_inclinacao": [
+              -0.0021275363254018376,
+              0.015674367039989087
+            ],
+            "ic95_contem_zero": true,
+            "p_valor": 0.11736964901759117,
+            "r2": 0.2779376615028885,
+            "variacao_pct_por_posicao": 0.6796406816014011
+          }
+        }
+      },
+      {
+        "experimento": "E1",
+        "metrica": "throughput_msg_s",
+        "broker": "rabbitmq",
+        "tamanho_bytes": 16384,
+        "disponivel": true,
+        "n": 20,
+        "inclinacao_log": -0.0026296010941148176,
+        "intercepto_log": 8.172694006459938,
+        "erro_padrao": 0.0008182169218590035,
+        "ic95_inclinacao": [
+          -0.004348611058946577,
+          -0.0009105911292830579
+        ],
+        "ic95_contem_zero": false,
+        "p_valor": 0.004813959636751524,
+        "r2": 0.3646004643437971,
+        "variacao_pct_por_posicao": -0.2626146721694922,
+        "por_bloco": {
+          "E1-B1": {
+            "disponivel": true,
+            "n": 10,
+            "inclinacao_log": -0.001196539471601924,
+            "intercepto_log": 8.158353461714551,
+            "erro_padrao": 0.0020742865458221707,
+            "ic95_inclinacao": [
+              -0.005979852823866215,
+              0.0035867738806623665
+            ],
+            "ic95_contem_zero": true,
+            "p_valor": 0.5799099778225543,
+            "r2": 0.03993266239095718,
+            "variacao_pct_por_posicao": -0.11958239036785612
+          },
+          "E1-B2": {
+            "disponivel": true,
+            "n": 10,
+            "inclinacao_log": -0.00037893698488935303,
+            "intercepto_log": 8.005762711107703,
+            "erro_padrao": 0.00269328296287291,
+            "ic95_inclinacao": [
+              -0.006589658634549211,
+              0.005831784664770505
+            ],
+            "ic95_contem_zero": true,
+            "p_valor": 0.8915874159038816,
+            "r2": 0.0024683498820467537,
+            "variacao_pct_por_posicao": -0.03788651973379853
+          }
+        }
+      },
+      {
+        "experimento": "E2",
+        "metrica": "latencia_p99_ms",
+        "broker": "kafka",
+        "tamanho_bytes": 1024,
+        "disponivel": true,
+        "n": 10,
+        "inclinacao_log": -0.053623285771470394,
+        "intercepto_log": 4.160519251721151,
+        "erro_padrao": 0.022767097085437085,
+        "ic95_inclinacao": [
+          -0.10612430579708301,
+          -0.0011222657458577687
+        ],
+        "ic95_contem_zero": false,
+        "p_valor": 0.04629682444834888,
+        "r2": 0.40948192325618116,
+        "variacao_pct_por_posicao": -5.2210915107918865,
+        "por_bloco": {
+          "E2-B1": {
+            "disponivel": true,
+            "n": 10,
+            "inclinacao_log": -0.053623285771470394,
+            "intercepto_log": 4.160519251721151,
+            "erro_padrao": 0.022767097085437085,
+            "ic95_inclinacao": [
+              -0.10612430579708301,
+              -0.0011222657458577687
+            ],
+            "ic95_contem_zero": false,
+            "p_valor": 0.04629682444834888,
+            "r2": 0.40948192325618116,
+            "variacao_pct_por_posicao": -5.2210915107918865
+          }
+        }
+      },
+      {
+        "experimento": "E2",
+        "metrica": "latencia_p99_ms",
+        "broker": "rabbitmq",
+        "tamanho_bytes": 1024,
+        "disponivel": true,
+        "n": 10,
+        "inclinacao_log": -0.04919852677649665,
+        "intercepto_log": 6.290044084870401,
+        "erro_padrao": 0.030155368568387936,
+        "ic95_inclinacao": [
+          -0.11873693139380495,
+          0.02033987784081165
+        ],
+        "ic95_contem_zero": true,
+        "p_valor": 0.14142974023980914,
+        "r2": 0.24965743801379867,
+        "variacao_pct_por_posicao": -4.800788498895603,
+        "por_bloco": {
+          "E2-B1": {
+            "disponivel": true,
+            "n": 10,
+            "inclinacao_log": -0.04919852677649665,
+            "intercepto_log": 6.290044084870401,
+            "erro_padrao": 0.030155368568387936,
+            "ic95_inclinacao": [
+              -0.11873693139380495,
+              0.02033987784081165
+            ],
+            "ic95_contem_zero": true,
+            "p_valor": 0.14142974023980914,
+            "r2": 0.24965743801379867,
+            "variacao_pct_por_posicao": -4.800788498895603
+          }
+        }
+      },
+      {
+        "experimento": "E2",
+        "metrica": "latencia_p99_ms",
+        "broker": "kafka",
+        "tamanho_bytes": 16384,
+        "disponivel": true,
+        "n": 10,
+        "inclinacao_log": -0.05143105243909116,
+        "intercepto_log": 4.981821890794993,
+        "erro_padrao": 0.025552287139955637,
+        "ic95_inclinacao": [
+          -0.11035473224775308,
+          0.0074926273695707715
+        ],
+        "ic95_contem_zero": true,
+        "p_valor": 0.07893768634276699,
+        "r2": 0.3361695882622438,
+        "variacao_pct_por_posicao": -5.013086113516918,
+        "por_bloco": {
+          "E2-B1": {
+            "disponivel": true,
+            "n": 10,
+            "inclinacao_log": -0.05143105243909116,
+            "intercepto_log": 4.981821890794993,
+            "erro_padrao": 0.025552287139955637,
+            "ic95_inclinacao": [
+              -0.11035473224775308,
+              0.0074926273695707715
+            ],
+            "ic95_contem_zero": true,
+            "p_valor": 0.07893768634276699,
+            "r2": 0.3361695882622438,
+            "variacao_pct_por_posicao": -5.013086113516918
+          }
+        }
+      },
+      {
+        "experimento": "E2",
+        "metrica": "latencia_p99_ms",
+        "broker": "rabbitmq",
+        "tamanho_bytes": 16384,
+        "disponivel": true,
+        "n": 10,
+        "inclinacao_log": 0.002591451394702387,
+        "intercepto_log": 4.7957378286858745,
+        "erro_padrao": 0.02449865785935592,
+        "ic95_inclinacao": [
+          -0.0539025549359244,
+          0.05908545772532918
+        ],
+        "ic95_contem_zero": true,
+        "p_valor": 0.9183617203120403,
+        "r2": 0.0013967045827339552,
+        "variacao_pct_por_posicao": 0.2594812107282074,
+        "por_bloco": {
+          "E2-B1": {
+            "disponivel": true,
+            "n": 10,
+            "inclinacao_log": 0.002591451394702387,
+            "intercepto_log": 4.7957378286858745,
+            "erro_padrao": 0.02449865785935592,
+            "ic95_inclinacao": [
+              -0.0539025549359244,
+              0.05908545772532918
+            ],
+            "ic95_contem_zero": true,
+            "p_valor": 0.9183617203120403,
+            "r2": 0.0013967045827339552,
+            "variacao_pct_por_posicao": 0.2594812107282074
+          }
+        }
+      }
+    ],
+    "efeito_bloco": [
+      {
+        "experimento": "E1",
+        "metrica": "throughput_msg_s",
+        "tamanho_bytes": 1024,
+        "disponivel": true,
+        "blocos": [
+          "E1-B1",
+          "E1-B2"
+        ],
+        "por_broker": {
+          "kafka": {
+            "blocos": {
+              "E1-B1": {
+                "n": 10,
+                "mediana": 151428.040336,
+                "iqr": 17817.09489800001,
+                "media_geometrica": 154696.27698048548
+              },
+              "E1-B2": {
+                "n": 10,
+                "mediana": 126713.5220765,
+                "iqr": 18911.435592499998,
+                "media_geometrica": 127323.26968348095
+              }
+            },
+            "comparacao_blocos": {
+              "razao_b2_b1": 0.8230532251241085,
+              "welch_log_p": 0.0023061603569647666,
+              "mann_whitney_p": 0.0051960423477451344
+            }
+          },
+          "rabbitmq": {
+            "blocos": {
+              "E1-B1": {
+                "n": 10,
+                "mediana": 11415.9212395,
+                "iqr": 1405.9764210000012,
+                "media_geometrica": 11088.104082403874
+              },
+              "E1-B2": {
+                "n": 10,
+                "mediana": 9910.150712499999,
+                "iqr": 1209.0650910000004,
+                "media_geometrica": 9915.221144767598
+              }
+            },
+            "comparacao_blocos": {
+              "razao_b2_b1": 0.8942215072189332,
+              "welch_log_p": 0.018103923389489338,
+              "mann_whitney_p": 0.028805559765312086
+            }
+          }
+        },
+        "modelo_ajustado_bloco": {
+          "disponivel": true,
+          "blocos": [
+            "E1-B1",
+            "E1-B2"
+          ],
+          "n_total": 40,
+          "gl_residual": 37,
+          "razao_broker_ajustada": 13.384864310727798,
+          "ic95_razao_ajustada": [
+            12.4721349460681,
+            14.364388566295466
+          ],
+          "p_broker_ajustado": 6.633133495627195e-42,
+          "razao_bloco": 0.8578997001350919,
+          "ic95_razao_bloco": [
+            0.7993985282092427,
+            0.920682074735112
+          ],
+          "p_bloco": 8.920257296737015e-05,
+          "efeito_bloco_significativo": true
+        }
+      },
+      {
+        "experimento": "E1",
+        "metrica": "throughput_msg_s",
+        "tamanho_bytes": 16384,
+        "disponivel": true,
+        "blocos": [
+          "E1-B1",
+          "E1-B2"
+        ],
+        "por_broker": {
+          "kafka": {
+            "blocos": {
+              "E1-B1": {
+                "n": 10,
+                "mediana": 9155.115794000001,
+                "iqr": 1871.5425934999985,
+                "media_geometrica": 9073.075228303669
+              },
+              "E1-B2": {
+                "n": 10,
+                "mediana": 9347.882195499998,
+                "iqr": 1093.8897047499995,
+                "media_geometrica": 8888.2638675496
+              }
+            },
+            "comparacao_blocos": {
+              "razao_b2_b1": 0.979630791533884,
+              "welch_log_p": 0.7681854714163395,
+              "mann_whitney_p": 0.6842105263157896
+            }
+          },
+          "rabbitmq": {
+            "blocos": {
+              "E1-B1": {
+                "n": 10,
+                "mediana": 3352.7315805,
+                "iqr": 254.75702175000015,
+                "media_geometrica": 3415.155049951985
+              },
+              "E1-B2": {
+                "n": 10,
+                "mediana": 3058.7356419999996,
+                "iqr": 361.1986332499996,
+                "media_geometrica": 2973.407828851714
+              }
+            },
+            "comparacao_blocos": {
+              "razao_b2_b1": 0.8706509032125842,
+              "welch_log_p": 0.0023950168171758494,
+              "mann_whitney_p": 0.003886206672584382
+            }
+          }
+        },
+        "modelo_ajustado_bloco": {
+          "disponivel": true,
+          "blocos": [
+            "E1-B1",
+            "E1-B2"
+          ],
+          "n_total": 40,
+          "gl_residual": 37,
+          "razao_broker_ajustada": 2.8180797052173063,
+          "ic95_razao_ajustada": [
+            2.5977006004193246,
+            3.0571549406716536
+          ],
+          "p_broker_ajustado": 3.0547300126641234e-25,
+          "razao_bloco": 0.9235347494619985,
+          "ic95_razao_bloco": [
+            0.8513126043752367,
+            1.0018839484818585
+          ],
+          "p_bloco": 0.05525265268735643,
+          "efeito_bloco_significativo": false
+        }
+      },
+      {
+        "experimento": "E2",
+        "metrica": "latencia_p99_ms",
+        "tamanho_bytes": 1024,
+        "disponivel": false,
+        "motivo": "menos de dois blocos registrados"
+      },
+      {
+        "experimento": "E2",
+        "metrica": "latencia_p99_ms",
+        "tamanho_bytes": 16384,
+        "disponivel": false,
+        "motivo": "menos de dois blocos registrados"
+      }
+    ],
+    "sensibilidade_repeticoes": {
+      "ha_repeticoes": true,
+      "n_ids_repetidos": 1,
+      "ids_repetidos": [
+        "E1-kafka-1k-r01"
+      ],
+      "altera_conclusao": false,
+      "diferencas": {
+        "E1_throughput_msg_s_1k": {
+          "razao_completa": 13.384864310727835,
+          "razao_sem_repeticoes": 13.269467597517528,
+          "delta_razao_pct": -0.8621433174919702,
+          "p_holm_completo": 7.900520268155762e-36,
+          "p_holm_sem_repeticoes": 4.423839587037627e-34,
+          "mudou_significancia": false,
+          "mudou_direcao": false
+        },
+        "E1_throughput_msg_s_16k": {
+          "razao_completa": 2.8180797052173063,
+          "razao_sem_repeticoes": 2.8180797052173063,
+          "delta_razao_pct": 0.0,
+          "p_holm_completo": 2.498262531273884e-23,
+          "p_holm_sem_repeticoes": 2.498262531273884e-23,
+          "mudou_significancia": false,
+          "mudou_direcao": false
+        },
+        "E2_latencia_p99_ms_1k": {
+          "razao_completa": 0.10704597575034049,
+          "razao_sem_repeticoes": 0.10704597575034049,
+          "delta_razao_pct": 0.0,
+          "p_holm_completo": 0.0004874199044742473,
+          "p_holm_sem_repeticoes": 0.0004874199044742473,
+          "mudou_significancia": false,
+          "mudou_direcao": false
+        },
+        "E2_latencia_p99_ms_16k": {
+          "razao_completa": 0.35387495716906664,
+          "razao_sem_repeticoes": 0.35387495716906664,
+          "delta_razao_pct": 0.0,
+          "p_holm_completo": 0.040838172341488004,
+          "p_holm_sem_repeticoes": 0.040838172341488004,
+          "mudou_significancia": false,
+          "mudou_direcao": false
+        }
+      },
+      "comparacoes_sem_repeticoes": {
+        "E1_throughput_msg_s_1k": {
+          "disponivel": true,
+          "n_kafka": 19,
+          "n_rabbitmq": 20,
+          "shapiro_log_kafka_p": 0.9464115541538287,
+          "shapiro_log_rabbitmq_p": 0.7414568663200811,
+          "teste_recomendado": "welch_log",
+          "welch_t": 60.08038400854738,
+          "welch_p": 1.1059598967594068e-34,
+          "mann_whitney_u": 380.0,
+          "mann_whitney_p": 2.9017778207699375e-11,
+          "razao_geometrica": 13.269467597517528,
+          "ic95_bootstrap": [
+            12.217333807073025,
+            14.403286263749472
+          ],
+          "cliff_delta": 1.0,
+          "cliff_magnitude": "grande",
+          "welch_p_holm": 4.423839587037627e-34,
+          "mann_whitney_p_holm": 8.705333462309812e-11,
+          "p_recomendado_holm": 4.423839587037627e-34
+        },
+        "E1_throughput_msg_s_16k": {
+          "disponivel": true,
+          "n_kafka": 20,
+          "n_rabbitmq": 20,
+          "shapiro_log_kafka_p": 0.24605261844364756,
+          "shapiro_log_rabbitmq_p": 0.5862695254916661,
+          "teste_recomendado": "welch_log",
+          "welch_t": 24.843906786413307,
+          "welch_p": 8.327541770912947e-24,
+          "mann_whitney_u": 400.0,
+          "mann_whitney_p": 1.4508889103849668e-11,
+          "razao_geometrica": 2.8180797052173063,
+          "ic95_bootstrap": [
+            2.5944787615256812,
+            3.0424344009011572
+          ],
+          "cliff_delta": 1.0,
+          "cliff_magnitude": "grande",
+          "welch_p_holm": 2.498262531273884e-23,
+          "mann_whitney_p_holm": 5.803555641539867e-11,
+          "p_recomendado_holm": 2.498262531273884e-23
+        },
+        "E2_latencia_p99_ms_1k": {
+          "disponivel": true,
+          "n_kafka": 10,
+          "n_rabbitmq": 10,
+          "shapiro_log_kafka_p": 0.09104497359488538,
+          "shapiro_log_rabbitmq_p": 0.08416731605014025,
+          "teste_recomendado": "welch_log",
+          "welch_t": -4.7336723631883135,
+          "welch_p": 0.00024370995223712365,
+          "mann_whitney_u": 3.0,
+          "mann_whitney_p": 0.0004374549211627663,
+          "razao_geometrica": 0.10704597575034049,
+          "ic95_bootstrap": [
+            0.04273047168154233,
+            0.2483375764472759
+          ],
+          "cliff_delta": -0.94,
+          "cliff_magnitude": "grande",
+          "welch_p_holm": 0.0004874199044742473,
+          "mann_whitney_p_holm": 0.0008749098423255326,
+          "p_recomendado_holm": 0.0004874199044742473
+        },
+        "E2_latencia_p99_ms_16k": {
+          "disponivel": true,
+          "n_kafka": 10,
+          "n_rabbitmq": 10,
+          "shapiro_log_kafka_p": 0.37483756996482553,
+          "shapiro_log_rabbitmq_p": 0.6956709854888029,
+          "teste_recomendado": "welch_log",
+          "welch_t": -2.2575645184965527,
+          "welch_p": 0.040838172341488004,
+          "mann_whitney_u": 28.0,
+          "mann_whitney_p": 0.10332875818721182,
+          "razao_geometrica": 0.35387495716906664,
+          "ic95_bootstrap": [
+            0.15379421532137613,
+            0.8582411463720218
+          ],
+          "cliff_delta": -0.44,
+          "cliff_magnitude": "médio",
+          "welch_p_holm": 0.040838172341488004,
+          "mann_whitney_p_holm": 0.10332875818721182,
+          "p_recomendado_holm": 0.040838172341488004
+        }
+      },
+      "interacoes_sem_repeticoes": {
+        "E1_throughput_msg_s": {
+          "disponivel": true,
+          "n_total": 79,
+          "contraste_log": -1.5494100293817095,
+          "razao_das_razoes": 0.2123732308404383,
+          "anova_f": 674.7655583010982,
+          "anova_gl": [
+            1,
+            75
+          ],
+          "anova_p": 3.092537826899964e-39,
+          "permutacao_p": 0.0001999600079984003,
+          "permutacoes": 5000
+        },
+        "E2_latencia_p99_ms": {
+          "disponivel": true,
+          "n_total": 40,
+          "contraste_log": 1.1956852003123286,
+          "razao_das_razoes": 3.3058221450042793,
+          "anova_f": 3.2899103657807407,
+          "anova_gl": [
+            1,
+            36
+          ],
+          "anova_p": 0.07804939695748381,
+          "permutacao_p": 0.07938412317536493,
+          "permutacoes": 5000
+        }
+      }
+    },
+    "carga_relativa_e2": [
+      {
+        "broker": "kafka",
+        "tamanho_bytes": 1024,
+        "taxa_alvo_e2_msg_s": 5253.0,
+        "throughput_e1_mediano_msg_s": 143050.7372035,
+        "throughput_e2_mediano_msg_s": 5294.127525,
+        "carga_relativa_alvo": 0.03672123683310508,
+        "carga_relativa_efetiva": 0.03700873989533323
+      },
+      {
+        "broker": "rabbitmq",
+        "tamanho_bytes": 1024,
+        "taxa_alvo_e2_msg_s": 5253.0,
+        "throughput_e1_mediano_msg_s": 10506.57107,
+        "throughput_e2_mediano_msg_s": 5304.460053,
+        "carga_relativa_alvo": 0.4999728231981588,
+        "carga_relativa_efetiva": 0.504870715446462
+      },
+      {
+        "broker": "kafka",
+        "tamanho_bytes": 16384,
+        "taxa_alvo_e2_msg_s": 1597.0,
+        "throughput_e1_mediano_msg_s": 9347.882195499998,
+        "throughput_e2_mediano_msg_s": 1611.2445505,
+        "carga_relativa_alvo": 0.170840835025583,
+        "carga_relativa_efetiva": 0.17236466151398883
+      },
+      {
+        "broker": "rabbitmq",
+        "tamanho_bytes": 16384,
+        "taxa_alvo_e2_msg_s": 1597.0,
+        "throughput_e1_mediano_msg_s": 3194.72001,
+        "throughput_e2_mediano_msg_s": 1618.7600244999999,
+        "carga_relativa_alvo": 0.4998873125034829,
+        "carga_relativa_efetiva": 0.5066985586946632
+      }
+    ],
+    "comparacao_cv_protocolo": [
+      {
+        "experimento": "E1",
+        "metrica": "throughput_msg_s",
+        "broker": "kafka",
+        "tamanho_bytes": 1024,
+        "n": 20,
+        "cv_observado": 0.15249704768736988,
+        "cv_protocolo_g1": 0.201,
+        "status_protocolo": "calculado",
+        "diferenca_pp": -4.850295231263013,
+        "atende_g1_20pct": true
+      },
+      {
+        "experimento": "E1",
+        "metrica": "throughput_msg_s",
+        "broker": "rabbitmq",
+        "tamanho_bytes": 1024,
+        "n": 20,
+        "cv_observado": 0.10992284300801976,
+        "cv_protocolo_g1": 0.0374,
+        "status_protocolo": "calculado",
+        "diferenca_pp": 7.252284300801976,
+        "atende_g1_20pct": true
+      },
+      {
+        "experimento": "E1",
+        "metrica": "throughput_msg_s",
+        "broker": "kafka",
+        "tamanho_bytes": 16384,
+        "n": 20,
+        "cv_observado": 0.14204864530777772,
+        "cv_protocolo_g1": 0.3034,
+        "status_protocolo": "calculado",
+        "diferenca_pp": -16.135135469222227,
+        "atende_g1_20pct": true
+      },
+      {
+        "experimento": "E1",
+        "metrica": "throughput_msg_s",
+        "broker": "rabbitmq",
+        "tamanho_bytes": 16384,
+        "n": 20,
+        "cv_observado": 0.11038587318433873,
+        "cv_protocolo_g1": 0.1118,
+        "status_protocolo": "calculado",
+        "diferenca_pp": -0.14141268156612624,
+        "atende_g1_20pct": true
+      },
+      {
+        "experimento": "E2",
+        "metrica": "latencia_p99_ms",
+        "broker": "kafka",
+        "tamanho_bytes": 1024,
+        "n": 10,
+        "cv_observado": 0.7071487347764973,
+        "cv_protocolo_g1": null,
+        "status_protocolo": "cv_indisponivel",
+        "diferenca_pp": null,
+        "atende_g1_20pct": null
+      },
+      {
+        "experimento": "E2",
+        "metrica": "latencia_p99_ms",
+        "broker": "rabbitmq",
+        "tamanho_bytes": 1024,
+        "n": 10,
+        "cv_observado": 1.1485281512587155,
+        "cv_protocolo_g1": null,
+        "status_protocolo": "cv_indisponivel",
+        "diferenca_pp": null,
+        "atende_g1_20pct": null
+      },
+      {
+        "experimento": "E2",
+        "metrica": "latencia_p99_ms",
+        "broker": "kafka",
+        "tamanho_bytes": 16384,
+        "n": 10,
+        "cv_observado": 1.2086432492305785,
+        "cv_protocolo_g1": null,
+        "status_protocolo": "cv_indisponivel",
+        "diferenca_pp": null,
+        "atende_g1_20pct": null
+      },
+      {
+        "experimento": "E2",
+        "metrica": "latencia_p99_ms",
+        "broker": "rabbitmq",
+        "tamanho_bytes": 16384,
+        "n": 10,
+        "cv_observado": 0.7295135177736272,
+        "cv_protocolo_g1": null,
+        "status_protocolo": "cv_indisponivel",
+        "diferenca_pp": null,
+        "atende_g1_20pct": null
+      }
+    ],
+    "outliers": [
+      {
+        "id_execucao": "E1-rabbitmq-16k-r03",
+        "experimento": "E1",
+        "metrica": "throughput_msg_s",
+        "broker": "rabbitmq",
+        "tamanho_bytes": 16384,
+        "bloco": "E1-B1",
+        "ordem": 1,
+        "tentativa": 1,
+        "valor": 4015.011014,
+        "limite_inferior": 2605.58620025,
+        "limite_superior": 3858.963970250001,
+        "direcao": "alto",
+        "removido": false
+      },
+      {
+        "id_execucao": "E1-rabbitmq-16k-r13",
+        "experimento": "E1",
+        "metrica": "throughput_msg_s",
+        "broker": "rabbitmq",
+        "tamanho_bytes": 16384,
+        "bloco": "E1-B2",
+        "ordem": 67,
+        "tentativa": 1,
+        "valor": 2539.43349,
+        "limite_inferior": 2605.58620025,
+        "limite_superior": 3858.963970250001,
+        "direcao": "baixo",
+        "removido": false
+      },
+      {
+        "id_execucao": "E2-kafka-16k-r02",
+        "experimento": "E2",
+        "metrica": "latencia_p99_ms",
+        "broker": "kafka",
+        "tamanho_bytes": 16384,
+        "bloco": "E2-B1",
+        "ordem": 3,
+        "tentativa": 1,
+        "valor": 332.001,
+        "limite_inferior": -123.5,
+        "limite_superior": 258.5,
+        "direcao": "alto",
+        "removido": false
+      },
+      {
+        "id_execucao": "E2-rabbitmq-16k-r03",
+        "experimento": "E2",
+        "metrica": "latencia_p99_ms",
+        "broker": "rabbitmq",
+        "tamanho_bytes": 16384,
+        "bloco": "E2-B1",
+        "ordem": 16,
+        "tentativa": 1,
+        "valor": 419.001,
+        "limite_inferior": -79.25,
+        "limite_superior": 366.75,
+        "direcao": "alto",
+        "removido": false
+      }
+    ]
+  },
+  "poder_piloto": [
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 0.15249704768736988,
+      "razao": 1.2,
+      "n": 10,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.462,
+      "mann_whitney": 0.437
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 0.15249704768736988,
+      "razao": 1.2,
+      "n": 15,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.742,
+      "mann_whitney": 0.707
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 0.15249704768736988,
+      "razao": 1.2,
+      "n": 20,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.883,
+      "mann_whitney": 0.8675
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 0.15249704768736988,
+      "razao": 1.5,
+      "n": 10,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.999,
+      "mann_whitney": 0.9985
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 0.15249704768736988,
+      "razao": 1.5,
+      "n": 15,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 1.0,
+      "mann_whitney": 1.0
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 0.15249704768736988,
+      "razao": 1.5,
+      "n": 20,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 1.0,
+      "mann_whitney": 1.0
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 0.15249704768736988,
+      "razao": 2.0,
+      "n": 10,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 1.0,
+      "mann_whitney": 1.0
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 0.15249704768736988,
+      "razao": 2.0,
+      "n": 15,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 1.0,
+      "mann_whitney": 1.0
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 0.15249704768736988,
+      "razao": 2.0,
+      "n": 20,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 1.0,
+      "mann_whitney": 1.0
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 0.14204864530777772,
+      "razao": 1.2,
+      "n": 10,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.538,
+      "mann_whitney": 0.506
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 0.14204864530777772,
+      "razao": 1.2,
+      "n": 15,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.7955,
+      "mann_whitney": 0.76
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 0.14204864530777772,
+      "razao": 1.2,
+      "n": 20,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.926,
+      "mann_whitney": 0.9045
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 0.14204864530777772,
+      "razao": 1.5,
+      "n": 10,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 1.0,
+      "mann_whitney": 0.9995
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 0.14204864530777772,
+      "razao": 1.5,
+      "n": 15,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 1.0,
+      "mann_whitney": 1.0
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 0.14204864530777772,
+      "razao": 1.5,
+      "n": 20,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 1.0,
+      "mann_whitney": 1.0
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 0.14204864530777772,
+      "razao": 2.0,
+      "n": 10,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 1.0,
+      "mann_whitney": 1.0
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 0.14204864530777772,
+      "razao": 2.0,
+      "n": 15,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 1.0,
+      "mann_whitney": 1.0
+    },
+    {
+      "experimento": "E1",
+      "metrica": "throughput_msg_s",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 0.14204864530777772,
+      "razao": 2.0,
+      "n": 20,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 1.0,
+      "mann_whitney": 1.0
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 1.1485281512587155,
+      "razao": 1.2,
+      "n": 10,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.018,
+      "mann_whitney": 0.016
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 1.1485281512587155,
+      "razao": 1.2,
+      "n": 15,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.0185,
+      "mann_whitney": 0.02
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 1.1485281512587155,
+      "razao": 1.2,
+      "n": 20,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.034,
+      "mann_whitney": 0.0315
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 1.1485281512587155,
+      "razao": 1.5,
+      "n": 10,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.05,
+      "mann_whitney": 0.0505
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 1.1485281512587155,
+      "razao": 1.5,
+      "n": 15,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.09,
+      "mann_whitney": 0.08
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 1.1485281512587155,
+      "razao": 1.5,
+      "n": 20,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.1195,
+      "mann_whitney": 0.1135
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 1.1485281512587155,
+      "razao": 2.0,
+      "n": 10,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.157,
+      "mann_whitney": 0.1455
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 1.1485281512587155,
+      "razao": 2.0,
+      "n": 15,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.3005,
+      "mann_whitney": 0.2695
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 1024,
+      "cv_observado_max": 1.1485281512587155,
+      "razao": 2.0,
+      "n": 20,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.415,
+      "mann_whitney": 0.3915
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 1.2086432492305785,
+      "razao": 1.2,
+      "n": 10,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.017,
+      "mann_whitney": 0.0175
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 1.2086432492305785,
+      "razao": 1.2,
+      "n": 15,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.0265,
+      "mann_whitney": 0.0235
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 1.2086432492305785,
+      "razao": 1.2,
+      "n": 20,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.0355,
+      "mann_whitney": 0.03
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 1.2086432492305785,
+      "razao": 1.5,
+      "n": 10,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.0565,
+      "mann_whitney": 0.0525
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 1.2086432492305785,
+      "razao": 1.5,
+      "n": 15,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.0835,
+      "mann_whitney": 0.073
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 1.2086432492305785,
+      "razao": 1.5,
+      "n": 20,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.1105,
+      "mann_whitney": 0.107
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 1.2086432492305785,
+      "razao": 2.0,
+      "n": 10,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.142,
+      "mann_whitney": 0.147
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 1.2086432492305785,
+      "razao": 2.0,
+      "n": 15,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.282,
+      "mann_whitney": 0.2495
+    },
+    {
+      "experimento": "E2",
+      "metrica": "latencia_p99_ms",
+      "tamanho_bytes": 16384,
+      "cv_observado_max": 1.2086432492305785,
+      "razao": 2.0,
+      "n": 20,
+      "alfa_efetivo": 0.0125,
+      "welch_log": 0.384,
+      "mann_whitney": 0.362
+    }
+  ],
+  "impacto_recursos": [
+    {
+      "experimento": "E1",
+      "broker": "kafka",
+      "tamanho_bytes": 1024,
+      "n": 20,
+      "cpu_hora_por_milhao_mediana": 0.00303470569828074,
+      "cpu_hora_por_milhao_gmean": 0.0031653905843419695,
+      "gib_hora_por_milhao_mediana": 0.006552878859067444,
+      "gib_hora_por_milhao_gmean": 0.0066059227836300066
+    },
+    {
+      "experimento": "E1",
+      "broker": "kafka",
+      "tamanho_bytes": 16384,
+      "n": 20,
+      "cpu_hora_por_milhao_mediana": 0.04344149585921193,
+      "cpu_hora_por_milhao_gmean": 0.04312938442545889,
+      "gib_hora_por_milhao_mediana": 0.10108878602300798,
+      "gib_hora_por_milhao_gmean": 0.10424010571510448
+    },
+    {
+      "experimento": "E1",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 1024,
+      "n": 20,
+      "cpu_hora_por_milhao_mediana": 0.06503974583092396,
+      "cpu_hora_por_milhao_gmean": 0.0654425350603561,
+      "gib_hora_por_milhao_mediana": 0.004879282946332304,
+      "gib_hora_por_milhao_gmean": 0.004937199590270119
+    },
+    {
+      "experimento": "E1",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 16384,
+      "n": 20,
+      "cpu_hora_por_milhao_mediana": 0.16310016735570512,
+      "cpu_hora_por_milhao_gmean": 0.16706209225175037,
+      "gib_hora_por_milhao_mediana": 0.018807904118549365,
+      "gib_hora_por_milhao_gmean": 0.01913559366839817
+    },
+    {
+      "experimento": "E2",
+      "broker": "kafka",
+      "tamanho_bytes": 1024,
+      "n": 10,
+      "cpu_hora_por_milhao_mediana": 0.1138828698567311,
+      "cpu_hora_por_milhao_gmean": 0.11777260569345802,
+      "gib_hora_por_milhao_mediana": 0.05040008607153497,
+      "gib_hora_por_milhao_gmean": 0.050206133144439294
+    },
+    {
+      "experimento": "E2",
+      "broker": "kafka",
+      "tamanho_bytes": 16384,
+      "n": 10,
+      "cpu_hora_por_milhao_mediana": 0.38363966439772523,
+      "cpu_hora_por_milhao_gmean": 0.3913320493241676,
+      "gib_hora_por_milhao_mediana": 0.22299458280561588,
+      "gib_hora_por_milhao_gmean": 0.23264522934875148
+    },
+    {
+      "experimento": "E2",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 1024,
+      "n": 10,
+      "cpu_hora_por_milhao_mediana": 0.1342702707550767,
+      "cpu_hora_por_milhao_gmean": 0.1349285144045781,
+      "gib_hora_por_milhao_mediana": 0.009273210285015083,
+      "gib_hora_por_milhao_gmean": 0.009285652820907543
+    },
+    {
+      "experimento": "E2",
+      "broker": "rabbitmq",
+      "tamanho_bytes": 16384,
+      "n": 10,
+      "cpu_hora_por_milhao_mediana": 0.3377718763484845,
+      "cpu_hora_por_milhao_gmean": 0.3397956089041544,
+      "gib_hora_por_milhao_mediana": 0.03193482859179096,
+      "gib_hora_por_milhao_gmean": 0.03193979722447889
+    }
+  ]
+}
