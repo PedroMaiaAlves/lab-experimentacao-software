@@ -217,3 +217,29 @@ def test_validador_reprova_hash_e_imagem(tmp_path):
     (diretorio / "manifesto.json").write_text(json.dumps(manifesto), encoding="utf-8")
     relatorio = validador.validar(diretorio)
     assert any("imagem kafka" in erro for erro in relatorio["erros"])
+
+
+def test_validador_aprova_e2_reduzido_quando_desvio_esta_registrado(tmp_path):
+    diretorio = _criar_coleta_sintetica(tmp_path)
+    with (diretorio / "resultados.csv").open(encoding="utf-8") as arquivo:
+        linhas = list(csv.DictReader(arquivo))
+        campos = list(linhas[0])
+    removidas = [r for r in linhas if r["bloco"] == "E2-B2"]
+    mantidas = [r for r in linhas if r["bloco"] != "E2-B2"]
+    with (diretorio / "resultados.csv").open("w", newline="", encoding="utf-8") as arquivo:
+        escritor = csv.DictWriter(arquivo, fieldnames=campos)
+        escritor.writeheader()
+        escritor.writerows(mantidas)
+    for linha in removidas:
+        (diretorio / linha["resultado_bruto"]).unlink()
+    (diretorio / "desvio_protocolo.json").write_text(
+        json.dumps({"tipo": "reducao_amostral_e2", "n_por_celula": {"E1": 20, "E2": 10}}),
+        encoding="utf-8",
+    )
+    _atualizar_hashes(diretorio)
+
+    reduzida = validador.validar(diretorio, fase="reduzida")
+    assert reduzida["valido"], reduzida["erros"]
+    assert reduzida["ids_validos"] == 120
+    assert reduzida["n_por_celula"] == {"E1": 20, "E2": 10}
+    assert not validador.validar(diretorio, fase="completa")["valido"]

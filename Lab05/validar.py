@@ -18,6 +18,7 @@ from experimento import plano  # noqa: E402
 from experimento.coleta import carregar_plano_oficial, sha256_arquivo  # noqa: E402
 
 PROTOCOLO = RAIZ / "data" / "plano" / "protocolo_oficial.json"
+DESVIO_REDUCAO = "desvio_protocolo.json"
 STATUS_VALIDOS = {"sucesso", "falha", "interrompida", "bloqueada"}
 
 
@@ -60,10 +61,28 @@ def validar(
     por_id_plano = {e.id_execucao: e for e in execucoes}
     if len(por_id_plano) != len(execucoes):
         erros.append("o plano contém IDs duplicados")
-    esperados = {
-        e.id_execucao for e in execucoes
-        if fase == "completa" or e.experimento == "E1"
-    }
+    if fase == "E1":
+        execucoes_esperadas = [e for e in execucoes if e.experimento == "E1"]
+        n_esperado = {"E1": protocolo["execucoes_por_celula"]}
+        desenho = "e1"
+    elif fase == "reduzida":
+        caminho_desvio = diretorio / DESVIO_REDUCAO
+        if not caminho_desvio.is_file():
+            erros.append(f"{DESVIO_REDUCAO} ausente para a validação reduzida")
+            desvio = {}
+        else:
+            desvio = json.loads(caminho_desvio.read_text(encoding="utf-8"))
+        if desvio.get("tipo") != "reducao_amostral_e2" or desvio.get("n_por_celula") != {"E1": 20, "E2": 10}:
+            erros.append("registro do desvio de redução do E2 inválido")
+        execucoes_esperadas = [e for e in execucoes if e.experimento == "E1" or e.bloco == "E2-B1"]
+        n_esperado = {"E1": 20, "E2": 10}
+        desenho = "e2_reduzido_por_prazo"
+        avisos.append("E2 validado com n=10 por célula; E2-B2 não foi executado por restrição de prazo")
+    else:
+        execucoes_esperadas = execucoes
+        n_esperado = {"E1": protocolo["execucoes_por_celula"], "E2": protocolo["execucoes_por_celula"]}
+        desenho = "completo"
+    esperados = {e.id_execucao for e in execucoes_esperadas}
 
     por_id: dict[str, list[dict[str, str]]] = defaultdict(list)
     for numero, linha in enumerate(linhas, start=2):
@@ -153,6 +172,13 @@ def validar(
         if sorted(numeros) != list(range(1, len(tentativas) + 1)):
             erros.append(f"{ident}: sequência de tentativas inválida")
 
+    sucessos_fora_do_desenho = sorted(
+        ident for ident, tentativas in por_id.items()
+        if ident not in esperados and any(r.get("status") == "sucesso" for r in tentativas)
+    )
+    if sucessos_fora_do_desenho:
+        erros.append("há sucessos fora do desenho validado: " + ", ".join(sucessos_fora_do_desenho))
+
     sucessos_por_id = {
         ident: [r for r in por_id.get(ident, []) if r.get("status") == "sucesso"]
         for ident in esperados
@@ -169,11 +195,12 @@ def validar(
         if len(sucessos) == 1:
             e = por_id_plano[ident]
             contagens[(e.experimento, e.broker, e.tamanho_bytes)] += 1
-    for exp in (("E1",) if fase == "E1" else plano.EXPERIMENTOS):
+    for exp in n_esperado:
         for broker in plano.BROKERS:
             for tamanho in plano.TAMANHOS_BYTES:
-                if contagens[(exp, broker, tamanho)] != protocolo["execucoes_por_celula"]:
-                    erros.append(f"{exp}/{broker}/{tamanho}: n válido diferente de 20")
+                esperado_n = n_esperado[exp]
+                if contagens[(exp, broker, tamanho)] != esperado_n:
+                    erros.append(f"{exp}/{broker}/{tamanho}: n válido diferente de {esperado_n}")
 
     ids_e1 = {e.id_execucao for e in execucoes if e.experimento == "E1"}
     ha_e2 = any(r.get("experimento") == "E2" for r in linhas)
@@ -221,6 +248,8 @@ def validar(
     return {
         "valido": not erros,
         "fase": fase,
+        "desenho": desenho,
+        "n_por_celula": n_esperado,
         "erros": erros,
         "avisos": avisos,
         "tentativas": len(linhas),
@@ -231,7 +260,7 @@ def validar(
 def main() -> int:
     parser = argparse.ArgumentParser(description="Valida a coleta oficial do Lab05")
     parser.add_argument("coleta", type=Path)
-    parser.add_argument("--fase", choices=("E1", "completa"), default="completa")
+    parser.add_argument("--fase", choices=("E1", "reduzida", "completa"), default="completa")
     args = parser.parse_args()
     relatorio = validar(args.coleta.resolve(), args.fase)
     print(json.dumps(relatorio, ensure_ascii=False, indent=2))
