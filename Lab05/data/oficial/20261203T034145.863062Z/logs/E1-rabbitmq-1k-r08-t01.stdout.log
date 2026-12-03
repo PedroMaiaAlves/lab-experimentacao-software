@@ -1,0 +1,66 @@
+04:28:03.617 [main] INFO Benchmark - Starting benchmark with config: {
+  "drivers" : [ "/workspace/drivers/rabbitmq.yaml" ],
+  "workers" : null,
+  "workersFile" : null,
+  "workloads" : [ "/resultados/20261203T034145.863062Z/workloads/E1-rabbitmq-1k-r08-t01.yaml" ],
+  "output" : "/resultados/20261203T034145.863062Z/raw/E1-rabbitmq-1k-r08-t01.json"
+}
+04:28:03.681 [main] INFO Benchmark - Workloads: {
+  "E1-rabbitmq-1k-r08-t01" : {
+    "name" : "lab05-E1-rabbitmq-1024",
+    "topics" : 1,
+    "partitionsPerTopic" : 1,
+    "keyDistributor" : "NO_KEY",
+    "messageSize" : 1024,
+    "messageSizeDistribution" : null,
+    "useRandomizedPayloads" : true,
+    "randomBytesRatio" : 1.0,
+    "randomizedPayloadPoolSize" : 1000,
+    "payloadFile" : null,
+    "subscriptionsPerTopic" : 1,
+    "producersPerTopic" : 1,
+    "consumerPerSubscription" : 1,
+    "producerRate" : 1000000,
+    "consumerBacklogSizeGB" : 0,
+    "backlogDrainRatio" : 1.0,
+    "testDurationMinutes" : 0,
+    "warmupDurationMinutes" : 0,
+    "testDurationSeconds" : 120,
+    "warmupDurationSeconds" : 30
+  }
+}
+04:28:03.809 [main] INFO Benchmark - --------------- WORKLOAD : lab05-E1-rabbitmq-1024 --- DRIVER : RabbitMQ 4.4.1 - duravel---------------
+04:28:04.085 [main] INFO LocalWorker - Driver: {
+  "name" : "RabbitMQ 4.4.1 - duravel",
+  "driverClass" : "io.openmessaging.benchmark.driver.rabbitmq.RabbitMqBenchmarkDriver"
+}
+04:28:04.128 [main] INFO LocalWorker - Created 1 topics in 20.658457 ms
+04:28:04.129 [main] INFO WorkloadGenerator - Created 1 topics in 21.696838 ms
+04:28:04.504 [main] INFO LocalWorker - Created 1 consumers in 374.011564 ms
+04:28:04.505 [main] INFO WorkloadGenerator - Created 1 consumers in 374.596616 ms
+04:28:04.616 [main] INFO LocalWorker - Created 1 producers in 110.256962 ms
+04:28:04.616 [main] INFO WorkloadGenerator - Created 1 producers in 110.795054 ms
+04:28:04.617 [main] INFO WorkloadGenerator - Waiting for consumers to be ready
+04:28:04.635 [main] INFO WorkloadGenerator - Waiting for topics to be ready -- Sent: 0, Received: 0
+04:28:06.636 [main] INFO WorkloadGenerator - Waiting for topics to be ready -- Sent: 1, Received: 1
+04:28:06.637 [main] INFO WorkloadGenerator - All consumers are ready
+04:28:06.680 [main] INFO WorkloadGenerator - ----- Starting warm-up traffic (30s) ------
+04:28:17.012 [main] INFO WorkloadGenerator - Pub rate  6165.3 msg/s /  6.0 MB/s | Pub err     0.0 err/s | Cons rate  6165.4 msg/s /  6.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 454.1 - 50%: 480.7 - 99%: 648.3 - 99.9%: 675.9 - Max: 677.6 | Pub Delay Latency (us) avg: 4770650.1 - 50%: 4558399.0 - 99%: 9475455.0 - 99.9%: 9482943.0 - Max: 9483455.0
+04:28:27.241 [main] INFO WorkloadGenerator - Pub rate  6669.1 msg/s /  6.5 MB/s | Pub err     0.0 err/s | Cons rate  6669.1 msg/s /  6.5 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 493.8 - 50%: 490.6 - 99%: 634.7 - 99.9%: 667.3 - Max: 695.3 | Pub Delay Latency (us) avg: 14758722.8 - 50%: 14808831.0 - 99%: 19610239.0 - 99.9%: 19800191.0 - Max: 19800575.0
+04:28:37.360 [main] INFO WorkloadGenerator - Pub rate  7152.3 msg/s /  7.0 MB/s | Pub err     0.0 err/s | Cons rate  7147.4 msg/s /  7.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 467.3 - 50%: 463.4 - 99%: 607.5 - 99.9%: 637.7 - Max: 643.5 | Pub Delay Latency (us) avg: 24878194.9 - 50%: 24796671.0 - 99%: 29790975.0 - 99.9%: 29892607.0 - Max: 29895295.0
+04:28:37.518 [main] INFO WorkloadGenerator - ----- Aggregated Pub Latency (ms) avg: 472.6 - 50%: 477.8 - 95%: 589.2 - 99%: 633.5 - 99.9%: 667.2 - 99.99%: 695.2 - Max: 695.3 | Pub Delay (us)  avg: 15375269.7 - 50%: 15718975.0 - 95%: 28658559.0 - 99%: 29783039.0 - 99.9%: 29987455.0 - 99.99%: 29993983.0 - Max: 29994239.0
+04:28:37.802 [main] INFO WorkloadGenerator - ----- Starting benchmark traffic (120s)------
+04:28:47.863 [main] INFO WorkloadGenerator - Pub rate 11411.8 msg/s / 11.1 MB/s | Pub err     0.0 err/s | Cons rate 11415.7 msg/s / 11.1 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 308.8 - 50%: 256.0 - 99%: 570.0 - 99.9%: 621.7 - Max: 641.2 | Pub Delay Latency (us) avg: 35960075.5 - 50%: 36086527.0 - 99%: 40510207.0 - 99.9%: 40605183.0 - Max: 40607743.0
+04:28:57.993 [main] INFO WorkloadGenerator - Pub rate 13427.5 msg/s / 13.1 MB/s | Pub err     0.0 err/s | Cons rate 13429.1 msg/s / 13.1 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 248.0 - 50%: 236.0 - 99%: 392.5 - 99.9%: 414.9 - Max: 424.4 | Pub Delay Latency (us) avg: 45479577.6 - 50%: 45435903.0 - 99%: 50474239.0 - 99.9%: 50553343.0 - Max: 50554623.0
+04:29:08.123 [main] INFO WorkloadGenerator - Pub rate 11314.6 msg/s / 11.0 MB/s | Pub err     0.0 err/s | Cons rate 11309.2 msg/s / 11.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 295.2 - 50%: 257.4 - 99%: 700.7 - 99.9%: 765.3 - Max: 770.9 | Pub Delay Latency (us) avg: 55082964.5 - 50%: 55127551.0 - 99%: 60000255.0 - 99.9%: 60000255.0 - Max: 60000255.0
+04:29:18.242 [main] INFO WorkloadGenerator - Pub rate  7060.0 msg/s /  6.9 MB/s | Pub err     0.0 err/s | Cons rate  7064.7 msg/s /  6.9 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 487.9 - 50%: 483.8 - 99%: 602.5 - 99.9%: 617.6 - Max: 620.6 | Pub Delay Latency (us) avg: 60000128.0 - 50%: 60000255.0 - 99%: 60000255.0 - 99.9%: 60000255.0 - Max: 60000255.0
+04:29:28.395 [main] INFO WorkloadGenerator - Pub rate  6942.8 msg/s /  6.8 MB/s | Pub err     0.0 err/s | Cons rate  6942.8 msg/s /  6.8 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 492.0 - 50%: 472.6 - 99%: 813.0 - 99.9%: 852.1 - Max: 858.1 | Pub Delay Latency (us) avg: 60000128.0 - 50%: 60000255.0 - 99%: 60000255.0 - 99.9%: 60000255.0 - Max: 60000255.0
+04:29:38.528 [main] INFO WorkloadGenerator - Pub rate  7092.1 msg/s /  6.9 MB/s | Pub err     0.0 err/s | Cons rate  7090.2 msg/s /  6.9 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 488.0 - 50%: 481.5 - 99%: 643.1 - 99.9%: 669.3 - Max: 682.0 | Pub Delay Latency (us) avg: 60000128.0 - 50%: 60000255.0 - 99%: 60000255.0 - 99.9%: 60000255.0 - Max: 60000255.0
+04:29:48.655 [main] INFO WorkloadGenerator - Pub rate  7024.0 msg/s /  6.9 MB/s | Pub err     0.0 err/s | Cons rate  7026.6 msg/s /  6.9 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 489.2 - 50%: 483.3 - 99%: 622.6 - 99.9%: 718.8 - Max: 723.0 | Pub Delay Latency (us) avg: 60000128.0 - 50%: 60000255.0 - 99%: 60000255.0 - 99.9%: 60000255.0 - Max: 60000255.0
+04:29:58.791 [main] INFO WorkloadGenerator - Pub rate 11366.7 msg/s / 11.1 MB/s | Pub err     0.0 err/s | Cons rate 11358.2 msg/s / 11.1 MB/s | Backlog:  0.1 K | Pub Latency (ms) avg: 304.7 - 50%: 273.0 - 99%: 510.2 - 99.9%: 520.6 - Max: 530.3 | Pub Delay Latency (us) avg: 60000128.0 - 50%: 60000255.0 - 99%: 60000255.0 - 99.9%: 60000255.0 - Max: 60000255.0
+04:30:08.939 [main] INFO WorkloadGenerator - Pub rate 12404.1 msg/s / 12.1 MB/s | Pub err     0.0 err/s | Cons rate 12406.9 msg/s / 12.1 MB/s | Backlog:  0.1 K | Pub Latency (ms) avg: 276.1 - 50%: 251.2 - 99%: 459.1 - 99.9%: 489.8 - Max: 490.8 | Pub Delay Latency (us) avg: 60000128.0 - 50%: 60000255.0 - 99%: 60000255.0 - 99.9%: 60000255.0 - Max: 60000255.0
+04:30:19.078 [main] INFO WorkloadGenerator - Pub rate 14019.4 msg/s / 13.7 MB/s | Pub err     0.0 err/s | Cons rate 14014.9 msg/s / 13.7 MB/s | Backlog:  0.1 K | Pub Latency (ms) avg: 241.7 - 50%: 230.0 - 99%: 409.2 - 99.9%: 438.7 - Max: 443.8 | Pub Delay Latency (us) avg: 60000128.0 - 50%: 60000255.0 - 99%: 60000255.0 - 99.9%: 60000255.0 - Max: 60000255.0
+04:30:29.205 [main] INFO WorkloadGenerator - Pub rate 12593.3 msg/s / 12.3 MB/s | Pub err     0.0 err/s | Cons rate 12602.8 msg/s / 12.3 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 270.8 - 50%: 253.2 - 99%: 553.3 - 99.9%: 607.1 - Max: 608.7 | Pub Delay Latency (us) avg: 60000128.0 - 50%: 60000255.0 - 99%: 60000255.0 - 99.9%: 60000255.0 - Max: 60000255.0
+04:30:39.342 [main] INFO WorkloadGenerator - Pub rate  9793.5 msg/s /  9.6 MB/s | Pub err     0.0 err/s | Cons rate  9793.5 msg/s /  9.6 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 347.8 - 50%: 279.3 - 99%: 623.6 - 99.9%: 668.9 - Max: 683.3 | Pub Delay Latency (us) avg: 60000128.0 - 50%: 60000255.0 - 99%: 60000255.0 - 99.9%: 60000255.0 - Max: 60000255.0
+04:30:39.493 [main] INFO WorkloadGenerator - ----- Aggregated Pub Latency (ms) avg: 329.9 - 50%: 271.5 - 95%: 545.5 - 99%: 616.3 - 99.9%: 797.3 - 99.99%: 851.9 - Max: 858.1 | Pub Delay (us)  avg: 55856992.3 - 50%: 60000255.0 - 95%: 60000255.0 - 99%: 60000255.0 - 99.9%: 60000255.0 - 99.99%: 60000255.0 - Max: 60000255.0
+04:30:40.097 [main] INFO Benchmark - Writing test result into /resultados/20261203T034145.863062Z/raw/E1-rabbitmq-1k-r08-t01.json

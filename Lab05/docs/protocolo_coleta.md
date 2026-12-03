@@ -239,3 +239,15 @@ uma linha por bloco nesta seção; declarar explicitamente `nenhum` quando não 
 
 | Coleta | Bloco | Início/fim (America/Sao_Paulo) | Máquina | Energia/temperatura | Desvio |
 | --- | --- | --- | --- | --- | --- |
+| 20261203T034145.863062Z | E1-B1 | 03/12/2026 00:41:57–02:43:32 | AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD | tomada; GUID do Esquema de Energia: 381b4222-f694-41f0-9685-ff5bb260df2e  (Equilibrado) | nenhum |
+| 20261203T034145.863062Z | E1-B1 | 03/12/2026 09:02:52–09:05:48 | AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD | tomada; GUID do Esquema de Energia: 381b4222-f694-41f0-9685-ff5bb260df2e  (Equilibrado) | repetição de falha técnica registrada: timeout do docker stats |
+| 20261203T034145.863062Z | E1-B2 | 03/12/2026 09:06:03–11:10:39 | AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD | tomada; GUID do Esquema de Energia: 381b4222-f694-41f0-9685-ff5bb260df2e  (Equilibrado) | nenhum |
+| 20261203T034145.863062Z | E2-B1 | 03/12/2026 11:10:56–12:30:51 | AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD | tomada; GUID do Esquema de Energia: 381b4222-f694-41f0-9685-ff5bb260df2e  (Equilibrado) | nenhum |
+
+### Desvio amostral decidido durante a coleta oficial
+
+Após concluir integralmente o E1 e o primeiro bloco balanceado do E2, o grupo cancelou o
+`E2-B2` por restrição de prazo. Nenhum resultado foi estimado, duplicado ou excluído. O
+desenho analisado mantém **n = 20 por célula no E1** e **n = 10 por célula no E2**. Essa
+decisão reduz o poder de H2 e H3 e deve acompanhar sua interpretação. O registro estruturado
+está em `data/oficial/20261203T034145.863062Z/desvio_protocolo.json`.

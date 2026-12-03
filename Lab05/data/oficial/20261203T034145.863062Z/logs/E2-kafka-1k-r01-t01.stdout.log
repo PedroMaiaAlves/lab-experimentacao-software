@@ -1,0 +1,455 @@
+15:01:44.113 [main] INFO Benchmark - Starting benchmark with config: {
+  "drivers" : [ "/workspace/drivers/kafka.yaml" ],
+  "workers" : null,
+  "workersFile" : null,
+  "workloads" : [ "/resultados/20261203T034145.863062Z/workloads/E2-kafka-1k-r01-t01.yaml" ],
+  "output" : "/resultados/20261203T034145.863062Z/raw/E2-kafka-1k-r01-t01.json"
+}
+15:01:44.182 [main] INFO Benchmark - Workloads: {
+  "E2-kafka-1k-r01-t01" : {
+    "name" : "lab05-E2-kafka-1024",
+    "topics" : 1,
+    "partitionsPerTopic" : 1,
+    "keyDistributor" : "NO_KEY",
+    "messageSize" : 1024,
+    "messageSizeDistribution" : null,
+    "useRandomizedPayloads" : true,
+    "randomBytesRatio" : 1.0,
+    "randomizedPayloadPoolSize" : 1000,
+    "payloadFile" : null,
+    "subscriptionsPerTopic" : 1,
+    "producersPerTopic" : 1,
+    "consumerPerSubscription" : 1,
+    "producerRate" : 5253,
+    "consumerBacklogSizeGB" : 0,
+    "backlogDrainRatio" : 1.0,
+    "testDurationMinutes" : 0,
+    "warmupDurationMinutes" : 0,
+    "testDurationSeconds" : 60,
+    "warmupDurationSeconds" : 30
+  }
+}
+15:01:44.372 [main] INFO Benchmark - --------------- WORKLOAD : lab05-E2-kafka-1024 --- DRIVER : Kafka 4.4.0 - duravel---------------
+15:01:44.636 [main] INFO LocalWorker - Driver: {
+  "name" : "Kafka 4.4.0 - duravel",
+  "driverClass" : "io.openmessaging.benchmark.driver.kafka.KafkaBenchmarkDriver"
+}
+15:01:44.675 [main] INFO AdminClientConfig - AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.servers = [kafka:9092]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 120000
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 120000
+	retries = 2147483647
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+15:01:44.783 [main] INFO AppInfoParser - Kafka version: 3.6.1
+15:01:44.784 [main] INFO AppInfoParser - Kafka commitId: 5e3c2b738d253ff5
+15:01:44.784 [main] INFO AppInfoParser - Kafka startTimeMs: 1796310104781
+15:01:45.282 [main] INFO LocalWorker - Created 1 topics in 478.750522 ms
+15:01:45.283 [main] INFO WorkloadGenerator - Created 1 topics in 479.870049 ms
+15:01:45.303 [main] INFO ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [kafka:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-sub-000-2Jxq9Ms-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 120000
+	enable.auto.commit = false
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = sub-000-2Jxq9Ms
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 16777216
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 120000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+
+15:01:45.372 [main] INFO AppInfoParser - Kafka version: 3.6.1
+15:01:45.373 [main] INFO AppInfoParser - Kafka commitId: 5e3c2b738d253ff5
+15:01:45.373 [main] INFO AppInfoParser - Kafka startTimeMs: 1796310105372
+15:01:45.376 [main] INFO KafkaConsumer - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Subscribed to topic(s): test-topic-0000000-D1Eq6Lw
+15:01:45.382 [main] INFO LocalWorker - Created 1 consumers in 97.519382 ms
+15:01:45.383 [main] INFO WorkloadGenerator - Created 1 consumers in 98.172752 ms
+15:01:45.396 [main] INFO ProducerConfig - ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 1048576
+	bootstrap.servers = [kafka:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = producer-1
+	compression.type = none
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 1
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 120000
+	retries = 2147483647
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.ByteArraySerializer
+
+15:01:45.413 [main] WARN KafkaProducer - [Producer clientId=producer-1] delivery.timeout.ms should be equal to or larger than linger.ms + request.timeout.ms. Setting it to 120001.
+15:01:45.421 [pool-3-thread-1] INFO Metadata - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+15:01:45.425 [main] INFO KafkaProducer - [Producer clientId=producer-1] Instantiated an idempotent producer.
+15:01:45.452 [main] INFO ProducerConfig - These configurations '[default.api.timeout.ms]' were supplied but are not used yet.
+15:01:45.453 [main] INFO AppInfoParser - Kafka version: 3.6.1
+15:01:45.453 [main] INFO AppInfoParser - Kafka commitId: 5e3c2b738d253ff5
+15:01:45.454 [main] INFO AppInfoParser - Kafka startTimeMs: 1796310105453
+15:01:45.456 [main] INFO LocalWorker - Created 1 producers in 73.238013 ms
+15:01:45.457 [main] INFO WorkloadGenerator - Created 1 producers in 73.841767 ms
+15:01:45.458 [main] INFO WorkloadGenerator - Waiting for consumers to be ready
+15:01:45.465 [kafka-producer-network-thread | producer-1] INFO Metadata - [Producer clientId=producer-1] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+15:01:45.530 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.534 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] (Re-)joining group
+15:01:45.560 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+15:01:45.560 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.561 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+15:01:45.562 [pool-3-thread-1] INFO NetworkClient - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Client requested disconnect from node 2147483646
+15:01:45.569 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.569 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+15:01:45.570 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.583 [kafka-producer-network-thread | producer-1] INFO TransactionManager - [Producer clientId=producer-1] ProducerId set to 0 with epoch 0
+15:01:45.603 [main] INFO WorkloadGenerator - Waiting for topics to be ready -- Sent: 0, Received: 0
+15:01:45.617 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.619 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+15:01:45.621 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] (Re-)joining group
+15:01:45.627 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+15:01:45.628 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.629 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+15:01:45.630 [pool-3-thread-1] INFO NetworkClient - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Client requested disconnect from node 2147483646
+15:01:45.636 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.637 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+15:01:45.637 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.720 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.722 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+15:01:45.724 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] (Re-)joining group
+15:01:45.730 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+15:01:45.730 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.730 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+15:01:45.731 [pool-3-thread-1] INFO NetworkClient - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Client requested disconnect from node 2147483646
+15:01:45.737 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.737 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+15:01:45.738 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.821 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.823 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+15:01:45.825 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] (Re-)joining group
+15:01:45.830 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+15:01:45.831 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.831 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+15:01:45.832 [pool-3-thread-1] INFO NetworkClient - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Client requested disconnect from node 2147483646
+15:01:45.836 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.837 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+15:01:45.837 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.924 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.926 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+15:01:45.927 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] (Re-)joining group
+15:01:45.934 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+15:01:45.934 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.935 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+15:01:45.935 [pool-3-thread-1] INFO NetworkClient - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Client requested disconnect from node 2147483646
+15:01:45.940 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:45.941 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+15:01:45.941 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.027 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.029 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+15:01:46.030 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] (Re-)joining group
+15:01:46.036 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+15:01:46.037 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.037 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+15:01:46.038 [pool-3-thread-1] INFO NetworkClient - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Client requested disconnect from node 2147483646
+15:01:46.042 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.042 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+15:01:46.042 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.128 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.130 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+15:01:46.131 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] (Re-)joining group
+15:01:46.136 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+15:01:46.137 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.138 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+15:01:46.139 [pool-3-thread-1] INFO NetworkClient - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Client requested disconnect from node 2147483646
+15:01:46.143 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.143 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+15:01:46.143 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.230 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.231 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+15:01:46.232 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] (Re-)joining group
+15:01:46.238 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+15:01:46.238 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.238 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+15:01:46.239 [pool-3-thread-1] INFO NetworkClient - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Client requested disconnect from node 2147483646
+15:01:46.242 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.243 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+15:01:46.243 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.332 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.335 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+15:01:46.337 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] (Re-)joining group
+15:01:46.342 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+15:01:46.343 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.343 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+15:01:46.343 [pool-3-thread-1] INFO NetworkClient - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Client requested disconnect from node 2147483646
+15:01:46.348 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.349 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Group coordinator kafka:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+15:01:46.349 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Requesting disconnect from last known coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.437 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+15:01:46.439 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+15:01:46.440 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] (Re-)joining group
+15:01:46.461 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Request joining group due to: need to re-join with the given member-id: consumer-sub-000-2Jxq9Ms-1-2cfe3d7f-0021-43c4-805d-e907f984baff
+15:01:46.463 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Request joining group due to: rebalance failed due to 'The group member needs to have a valid member id before actually entering a consumer group.' (MemberIdRequiredException)
+15:01:46.464 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] (Re-)joining group
+15:01:46.535 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Successfully joined group with generation Generation{generationId=1, memberId='consumer-sub-000-2Jxq9Ms-1-2cfe3d7f-0021-43c4-805d-e907f984baff', protocol='range'}
+15:01:46.552 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Finished assignment for group at generation 1: {consumer-sub-000-2Jxq9Ms-1-2cfe3d7f-0021-43c4-805d-e907f984baff=Assignment(partitions=[test-topic-0000000-D1Eq6Lw-0])}
+15:01:46.565 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Successfully synced group in generation Generation{generationId=1, memberId='consumer-sub-000-2Jxq9Ms-1-2cfe3d7f-0021-43c4-805d-e907f984baff', protocol='range'}
+15:01:46.566 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Notifying assignor about the new Assignment(partitions=[test-topic-0000000-D1Eq6Lw-0])
+15:01:46.571 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Adding newly assigned partitions: test-topic-0000000-D1Eq6Lw-0
+15:01:46.596 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Found no committed offset for partition test-topic-0000000-D1Eq6Lw-0
+15:01:46.628 [pool-3-thread-1] INFO SubscriptionState - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Resetting offset for partition test-topic-0000000-D1Eq6Lw-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[kafka:9092 (id: 1 rack: null)], epoch=0}}.
+15:01:47.604 [main] INFO WorkloadGenerator - Waiting for topics to be ready -- Sent: 1, Received: 1
+15:01:47.604 [main] INFO WorkloadGenerator - All consumers are ready
+15:01:47.648 [main] INFO WorkloadGenerator - ----- Starting warm-up traffic (30s) ------
+15:01:58.021 [main] INFO WorkloadGenerator - Pub rate  5171.3 msg/s /  5.1 MB/s | Pub err     0.0 err/s | Cons rate  5170.5 msg/s /  5.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  7.6 - 50%:  3.1 - 99%: 55.8 - 99.9%: 74.7 - Max: 76.5 | Pub Delay Latency (us) avg: 4535.3 - 50%: 142.0 - 99%: 41850.0 - 99.9%: 53508.0 - Max: 56086.0
+15:02:08.212 [main] INFO WorkloadGenerator - Pub rate  5318.2 msg/s /  5.2 MB/s | Pub err     0.0 err/s | Cons rate  5319.1 msg/s /  5.2 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  4.7 - 50%:  1.9 - 99%: 37.9 - 99.9%: 45.9 - Max: 49.8 | Pub Delay Latency (us) avg: 726.0 - 50%: 126.0 - 99%: 16485.0 - 99.9%: 40314.0 - Max: 50383.0
+15:02:18.260 [main] INFO WorkloadGenerator - Pub rate  5251.4 msg/s /  5.1 MB/s | Pub err     0.0 err/s | Cons rate  5251.4 msg/s /  5.1 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  2.0 - 50%:  1.6 - 99%: 14.8 - 99.9%: 23.1 - Max: 27.2 | Pub Delay Latency (us) avg: 166.8 - 50%: 121.0 - 99%: 382.0 - 99.9%: 17729.0 - Max: 27405.0
+15:02:18.342 [main] INFO WorkloadGenerator - ----- Aggregated Pub Latency (ms) avg:  4.7 - 50%:  2.0 - 95%: 20.2 - 99%: 43.3 - 99.9%: 69.8 - 99.99%: 75.7 - Max: 76.5 | Pub Delay (us)  avg: 1812.3 - 50%: 127.0 - 95%: 14137.0 - 99%: 32200.0 - 99.9%: 49482.0 - 99.99%: 55313.0 - Max: 56086.0
+15:02:18.642 [main] INFO WorkloadGenerator - ----- Starting benchmark traffic (60s)------
+15:02:28.705 [main] INFO WorkloadGenerator - Pub rate  5451.5 msg/s /  5.3 MB/s | Pub err     0.0 err/s | Cons rate  5451.0 msg/s /  5.3 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  1.6 - 50%:  1.5 - 99%:  3.7 - 99.9%: 15.4 - Max: 21.6 | Pub Delay Latency (us) avg: 152.1 - 50%: 119.0 - 99%: 304.0 - 99.9%: 10157.0 - Max: 17895.0
+15:02:38.747 [main] INFO WorkloadGenerator - Pub rate  5261.9 msg/s /  5.1 MB/s | Pub err     0.0 err/s | Cons rate  5261.4 msg/s /  5.1 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  1.9 - 50%:  1.6 - 99%: 11.0 - 99.9%: 20.2 - Max: 23.3 | Pub Delay Latency (us) avg: 174.3 - 50%: 120.0 - 99%: 1664.0 - 99.9%: 9097.0 - Max: 15308.0
+15:02:48.785 [main] INFO WorkloadGenerator - Pub rate  5250.1 msg/s /  5.1 MB/s | Pub err     0.0 err/s | Cons rate  5251.0 msg/s /  5.1 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  1.7 - 50%:  1.5 - 99%:  6.0 - 99.9%: 38.0 - Max: 42.4 | Pub Delay Latency (us) avg: 127.0 - 50%: 119.0 - 99%: 307.0 - 99.9%: 1900.0 - Max: 3962.0
+15:02:58.817 [main] INFO WorkloadGenerator - Pub rate  5255.1 msg/s /  5.1 MB/s | Pub err     0.0 err/s | Cons rate  5255.2 msg/s /  5.1 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  1.6 - 50%:  1.5 - 99%:  3.9 - 99.9%:  9.2 - Max: 12.2 | Pub Delay Latency (us) avg: 121.3 - 50%: 117.0 - 99%: 265.0 - 99.9%: 983.0 - Max: 2417.0
+15:03:08.841 [main] INFO WorkloadGenerator - Pub rate  5254.0 msg/s /  5.1 MB/s | Pub err     0.0 err/s | Cons rate  5253.0 msg/s /  5.1 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  1.5 - 50%:  1.4 - 99%:  3.1 - 99.9%:  8.2 - Max: 11.6 | Pub Delay Latency (us) avg: 123.6 - 50%: 117.0 - 99%: 285.0 - 99.9%: 1848.0 - Max: 3798.0
+15:03:18.868 [main] INFO WorkloadGenerator - Pub rate  5253.2 msg/s /  5.1 MB/s | Pub err     0.0 err/s | Cons rate  5254.2 msg/s /  5.1 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  1.6 - 50%:  1.4 - 99%:  5.6 - 99.9%: 18.5 - Max: 24.8 | Pub Delay Latency (us) avg: 124.0 - 50%: 117.0 - 99%: 311.0 - 99.9%: 1692.0 - Max: 2979.0
+15:03:18.898 [main] INFO WorkloadGenerator - ----- Aggregated Pub Latency (ms) avg:  1.7 - 50%:  1.5 - 95%:  2.6 - 99%:  5.5 - 99.9%: 19.0 - 99.99%: 39.4 - Max: 42.4 | Pub Delay (us)  avg: 137.1 - 50%: 118.0 - 95%: 175.0 - 99%: 382.0 - 99.9%: 4471.0 - 99.99%: 13853.0 - Max: 17895.0
+15:03:19.074 [main] INFO KafkaProducer - [Producer clientId=producer-1] Closing the Kafka producer with timeoutMillis = 9223372036854775807 ms.
+15:03:19.082 [main] INFO Metrics - Metrics scheduler closed
+15:03:19.082 [main] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+15:03:19.082 [main] INFO Metrics - Metrics reporters closed
+15:03:19.083 [main] INFO AppInfoParser - App info kafka.producer for producer-1 unregistered
+15:03:19.110 [main] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Revoke previously assigned partitions test-topic-0000000-D1Eq6Lw-0
+15:03:19.111 [main] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Member consumer-sub-000-2Jxq9Ms-1-2cfe3d7f-0021-43c4-805d-e907f984baff sending LeaveGroup request to coordinator kafka:9092 (id: 2147483646 rack: null) due to the consumer is being closed
+15:03:19.113 [main] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Resetting generation and member id due to: consumer pro-actively leaving the group
+15:03:19.113 [main] INFO ConsumerCoordinator - [Consumer clientId=consumer-sub-000-2Jxq9Ms-1, groupId=sub-000-2Jxq9Ms] Request joining group due to: consumer pro-actively leaving the group
+15:03:19.410 [main] INFO Metrics - Metrics scheduler closed
+15:03:19.411 [main] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+15:03:19.411 [main] INFO Metrics - Metrics reporters closed
+15:03:19.415 [main] INFO AppInfoParser - App info kafka.consumer for consumer-sub-000-2Jxq9Ms-1 unregistered
+15:03:19.415 [main] INFO KafkaProducer - [Producer clientId=producer-1] Closing the Kafka producer with timeoutMillis = 9223372036854775807 ms.
+15:03:19.416 [main] INFO Metrics - Metrics scheduler closed
+15:03:19.416 [main] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+15:03:19.416 [main] INFO Metrics - Metrics reporters closed
+15:03:19.417 [main] INFO AppInfoParser - App info kafka.producer for producer-1 unregistered
+15:03:19.418 [kafka-admin-client-thread | adminclient-1] INFO AppInfoParser - App info kafka.admin.client for adminclient-1 unregistered
+15:03:19.421 [kafka-admin-client-thread | adminclient-1] INFO Metrics - Metrics scheduler closed
+15:03:19.421 [kafka-admin-client-thread | adminclient-1] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+15:03:19.422 [kafka-admin-client-thread | adminclient-1] INFO Metrics - Metrics reporters closed
+15:03:19.422 [main] INFO Benchmark - Writing test result into /resultados/20261203T034145.863062Z/raw/E2-kafka-1k-r01-t01.json

@@ -15,3 +15,6 @@ Lab03/notebooks/*_s03_a.ipynb text eol=lf
 # Lab05: arquivos consumidos dentro de containers Linux (git apply, awk, YAML) precisam de LF
 Lab05/benchmark/** text eol=lf
 Lab05/docker-compose.yml text eol=lf
+# Resultados oficiais precisam preservar os bytes exatos para verificação SHA-256.
+Lab05/data/oficial/** binary
+Lab05/data/oficial/20261203T034145.863062Z/logs/E1-kafka-16k-r12-t01.stdout.log filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,60 @@
+14:42:24.816 [main] INFO Benchmark - Starting benchmark with config: {
+  "drivers" : [ "/workspace/drivers/rabbitmq.yaml" ],
+  "workers" : null,
+  "workersFile" : null,
+  "workloads" : [ "/resultados/20261203T034145.863062Z/workloads/E2-rabbitmq-16k-r03-t01.yaml" ],
+  "output" : "/resultados/20261203T034145.863062Z/raw/E2-rabbitmq-16k-r03-t01.json"
+}
+14:42:24.879 [main] INFO Benchmark - Workloads: {
+  "E2-rabbitmq-16k-r03-t01" : {
+    "name" : "lab05-E2-rabbitmq-16384",
+    "topics" : 1,
+    "partitionsPerTopic" : 1,
+    "keyDistributor" : "NO_KEY",
+    "messageSize" : 16384,
+    "messageSizeDistribution" : null,
+    "useRandomizedPayloads" : true,
+    "randomBytesRatio" : 1.0,
+    "randomizedPayloadPoolSize" : 1000,
+    "payloadFile" : null,
+    "subscriptionsPerTopic" : 1,
+    "producersPerTopic" : 1,
+    "consumerPerSubscription" : 1,
+    "producerRate" : 1597,
+    "consumerBacklogSizeGB" : 0,
+    "backlogDrainRatio" : 1.0,
+    "testDurationMinutes" : 0,
+    "warmupDurationMinutes" : 0,
+    "testDurationSeconds" : 60,
+    "warmupDurationSeconds" : 30
+  }
+}
+14:42:24.996 [main] INFO Benchmark - --------------- WORKLOAD : lab05-E2-rabbitmq-16384 --- DRIVER : RabbitMQ 4.4.1 - duravel---------------
+14:42:25.441 [main] INFO LocalWorker - Driver: {
+  "name" : "RabbitMQ 4.4.1 - duravel",
+  "driverClass" : "io.openmessaging.benchmark.driver.rabbitmq.RabbitMqBenchmarkDriver"
+}
+14:42:25.474 [main] INFO LocalWorker - Created 1 topics in 12.594721 ms
+14:42:25.474 [main] INFO WorkloadGenerator - Created 1 topics in 13.58137 ms
+14:42:25.806 [main] INFO LocalWorker - Created 1 consumers in 330.59823 ms
+14:42:25.807 [main] INFO WorkloadGenerator - Created 1 consumers in 331.175269 ms
+14:42:25.917 [main] INFO LocalWorker - Created 1 producers in 109.98641 ms
+14:42:25.918 [main] INFO WorkloadGenerator - Created 1 producers in 110.537478 ms
+14:42:25.919 [main] INFO WorkloadGenerator - Waiting for consumers to be ready
+14:42:25.923 [main] INFO WorkloadGenerator - Waiting for topics to be ready -- Sent: 0, Received: 0
+14:42:27.923 [main] INFO WorkloadGenerator - Waiting for topics to be ready -- Sent: 1, Received: 1
+14:42:27.924 [main] INFO WorkloadGenerator - All consumers are ready
+14:42:28.039 [main] INFO WorkloadGenerator - ----- Starting warm-up traffic (30s) ------
+14:42:38.211 [main] INFO WorkloadGenerator - Pub rate  1549.1 msg/s / 24.2 MB/s | Pub err     0.0 err/s | Cons rate  1549.2 msg/s / 24.2 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 85.5 - 50%: 11.1 - 99%: 296.3 - 99.9%: 320.7 - Max: 330.0 | Pub Delay Latency (us) avg: 1039.3 - 50%: 122.0 - 99%: 21787.0 - 99.9%: 33603.0 - Max: 37316.0
+14:42:48.286 [main] INFO WorkloadGenerator - Pub rate  1624.1 msg/s / 25.4 MB/s | Pub err     0.0 err/s | Cons rate  1624.1 msg/s / 25.4 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 181.7 - 50%: 211.3 - 99%: 472.2 - 99.9%: 510.9 - Max: 520.2 | Pub Delay Latency (us) avg: 1524.4 - 50%: 117.0 - 99%: 50362.0 - 99.9%: 121922.0 - Max: 130928.0
+14:42:58.357 [main] INFO WorkloadGenerator - Pub rate  1611.6 msg/s / 25.2 MB/s | Pub err     0.0 err/s | Cons rate  1611.6 msg/s / 25.2 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 63.0 - 50%: 11.6 - 99%: 211.8 - 99.9%: 266.8 - Max: 276.8 | Pub Delay Latency (us) avg: 184.2 - 50%: 118.0 - 99%: 1183.0 - 99.9%: 15794.0 - Max: 21388.0
+14:42:58.441 [main] INFO WorkloadGenerator - ----- Aggregated Pub Latency (ms) avg: 110.5 - 50%: 72.6 - 95%: 296.4 - 99%: 400.7 - 99.9%: 503.4 - 99.99%: 517.8 - Max: 520.2 | Pub Delay (us)  avg: 915.4 - 50%: 119.0 - 95%: 796.0 - 99%: 21957.0 - 99.9%: 102966.0 - 99.99%: 129046.0 - Max: 130928.0
+14:42:58.926 [main] INFO WorkloadGenerator - ----- Starting benchmark traffic (60s)------
+14:43:08.980 [main] INFO WorkloadGenerator - Pub rate  1686.2 msg/s / 26.3 MB/s | Pub err     0.0 err/s | Cons rate  1686.2 msg/s / 26.3 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  9.1 - 50%:  7.5 - 99%: 33.9 - 99.9%: 93.4 - Max: 100.8 | Pub Delay Latency (us) avg: 213.3 - 50%: 123.0 - 99%: 1795.0 - 99.9%: 18914.0 - Max: 22513.0
+14:43:19.018 [main] INFO WorkloadGenerator - Pub rate  1601.2 msg/s / 25.0 MB/s | Pub err     0.0 err/s | Cons rate  1601.2 msg/s / 25.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  8.7 - 50%:  8.0 - 99%: 22.3 - 99.9%: 32.9 - Max: 38.2 | Pub Delay Latency (us) avg: 206.6 - 50%: 121.0 - 99%: 2392.0 - 99.9%: 13720.0 - Max: 16023.0
+14:43:29.052 [main] INFO WorkloadGenerator - Pub rate  1596.9 msg/s / 25.0 MB/s | Pub err     0.0 err/s | Cons rate  1596.9 msg/s / 25.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  9.5 - 50%:  7.4 - 99%: 43.4 - 99.9%: 114.7 - Max: 122.1 | Pub Delay Latency (us) avg: 221.1 - 50%: 122.0 - 99%: 2715.0 - 99.9%: 12298.0 - Max: 18672.0
+14:43:39.087 [main] INFO WorkloadGenerator - Pub rate  1596.5 msg/s / 24.9 MB/s | Pub err     0.0 err/s | Cons rate  1596.5 msg/s / 24.9 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  8.8 - 50%:  7.9 - 99%: 26.8 - 99.9%: 37.0 - Max: 41.7 | Pub Delay Latency (us) avg: 153.7 - 50%: 120.0 - 99%: 1102.0 - 99.9%: 3380.0 - Max: 4673.0
+14:43:49.127 [main] INFO WorkloadGenerator - Pub rate  1587.5 msg/s / 24.8 MB/s | Pub err     0.0 err/s | Cons rate  1576.4 msg/s / 24.6 MB/s | Backlog:  0.1 K | Pub Latency (ms) avg: 191.3 - 50%: 176.8 - 99%: 511.4 - 99.9%: 555.1 - Max: 564.5 | Pub Delay Latency (us) avg: 6120.6 - 50%: 120.0 - 99%: 140878.0 - 99.9%: 198500.0 - Max: 207450.0
+14:43:59.206 [main] INFO WorkloadGenerator - Pub rate  1557.6 msg/s / 24.3 MB/s | Pub err     0.0 err/s | Cons rate  1568.6 msg/s / 24.5 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 210.5 - 50%: 207.7 - 99%: 374.6 - 99.9%: 407.7 - Max: 417.1 | Pub Delay Latency (us) avg: 233.7 - 50%: 111.0 - 99%: 2519.0 - 99.9%: 20661.0 - Max: 29573.0
+14:43:59.292 [main] INFO WorkloadGenerator - ----- Aggregated Pub Latency (ms) avg: 72.5 - 50%:  9.3 - 95%: 300.4 - 99%: 407.0 - 99.9%: 527.5 - 99.99%: 558.9 - Max: 564.5 | Pub Delay (us)  avg: 1185.5 - 50%: 120.0 - 95%: 469.0 - 99%: 29121.0 - 99.9%: 158393.0 - 99.99%: 202119.0 - Max: 207450.0
+14:43:59.609 [main] INFO Benchmark - Writing test result into /resultados/20261203T034145.863062Z/raw/E2-rabbitmq-16k-r03-t01.json
